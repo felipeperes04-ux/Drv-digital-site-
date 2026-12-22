@@ -301,7 +301,103 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
 .pf-meta small{color:var(--blue-2);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 .pf-frame{display:block;width:100%;aspect-ratio:9/14;border:0;background:#000}
 @media(min-width:900px){.pf-frame{aspect-ratio:9/13}}
+
+/* ---------- Animações premium (estilo Apple) ---------- */
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+/* Header encolhe ao rolar */
+.nav{transition:height .45s var(--ease)}
+header.scrolled .nav{height:58px}
+.logo svg{transition:height .45s var(--ease),width .45s var(--ease),filter .6s ease}
+header.scrolled .logo svg{height:32px;width:78px}
+@media(max-width:899px){header.scrolled .logo svg{height:30px;width:73px}}
+@media(max-width:380px){header.scrolled .logo svg{height:28px;width:68px}}
+/* Brilho sutil varrendo a logo (header e CTA final) */
+.logo{position:relative;overflow:hidden}
+.logo::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);
+  transform:translateX(-130%)}
+body.loaded .logo::after{animation:logoShine 1.6s var(--ease) .5s 1}
+.final .logo::after{animation:none}
+.final.in-view .logo::after{animation:logoShine 1.8s var(--ease) .3s 1}
+@keyframes logoShine{to{transform:translateX(130%)}}
+/* Hero cinematográfico: título por linhas + entrada em cascata */
+.line-mask{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
+.line{display:block;transform:translateY(110%);transition:transform 1.05s var(--ease)}
+body.loaded .line{transform:none}
+body.loaded .line-mask:nth-child(2) .line{transition-delay:.12s}
+body.loaded .line-mask:nth-child(3) .line{transition-delay:.24s}
+.hero-sub,.hero-ctas,.hero-meta,.hero-card{opacity:0;transform:translateY(26px);
+  transition:opacity .95s var(--ease),transform .95s var(--ease)}
+body.loaded .hero-sub{opacity:1;transform:none;transition-delay:.45s}
+body.loaded .hero-ctas{opacity:1;transform:none;transition-delay:.58s}
+body.loaded .hero-meta{opacity:1;transform:none;transition-delay:.7s}
+body.loaded .hero-card{opacity:1;transform:none;transition-delay:.5s}
+/* Glow ambiente do hero respirando devagar */
+.hero::before{animation:heroGlow 9s ease-in-out infinite alternate}
+@keyframes heroGlow{from{opacity:.75}to{opacity:1}}
+/* Reveal refinado com stagger nos filhos */
+.reveal{transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.stagger>*{opacity:0;transform:translateY(28px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
+.stagger.in>*{opacity:1;transform:none}
+.stagger.in>*:nth-child(2){transition-delay:.08s}
+.stagger.in>*:nth-child(3){transition-delay:.16s}
+.stagger.in>*:nth-child(4){transition-delay:.24s}
+.stagger.in>*:nth-child(5){transition-delay:.32s}
+.stagger.in>*:nth-child(6){transition-delay:.4s}
+.stagger.in>*:nth-child(n+7){transition-delay:.48s}
+/* Botões: brilho que segue o cursor + elevação */
+.btn{position:relative;overflow:hidden;transition:transform .35s var(--ease),background .25s,box-shadow .35s}
+.btn::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(180px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.28),transparent 65%)}
+.btn:hover::before{opacity:1}
+.btn-blue:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,157,255,.4)}
+.btn:active{transform:translateY(0) scale(.98)}
+/* Serviços: linha desliza e seta gira no hover */
+.service{transition:background .4s,padding-left .45s var(--ease)}
+@media(min-width:860px){.service:hover{padding-left:20px}}
+.service .arrow{transition:background .35s,border-color .35s,transform .45s var(--ease)}
+.service:hover .arrow{transform:rotate(-38deg)}
+/* Cards de processo/incluídos: elevação + borda azul */
+.step,.inc{transition:transform .45s var(--ease),border-color .45s,box-shadow .45s}
+.step:hover,.inc:hover{transform:translateY(-6px);border-color:rgba(56,200,255,.45);box-shadow:0 22px 50px rgba(0,0,0,.45)}
+/* Segmentos: sobem no hover */
+.segments span{transition:transform .35s var(--ease),border-color .35s,color .35s,background .35s}
+.segments span:hover{transform:translateY(-3px);background:rgba(0,157,255,.08)}
+/* Portfólio: zoom suave da capa + play pulsante */
+.pf-play{background-size:cover;transition:background-size .8s var(--ease)}
+.pf-card:hover .pf-play{background-size:112%}
+.pf-btn{transition:transform .4s var(--ease),background .3s}
+.pf-btn::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(56,200,255,.7);
+  animation:pfPulse 2.4s ease-out infinite}
+@keyframes pfPulse{0%{transform:scale(1);opacity:.8}70%{transform:scale(1.55);opacity:0}100%{opacity:0}}
+.pf-card:hover .pf-btn{background:var(--blue)}
+/* FAQ: abertura suave */
+.faq-a{display:block;max-height:0;overflow:hidden;opacity:0;padding-top:0;padding-bottom:0;
+  transition:max-height .5s var(--ease),opacity .45s,padding .5s var(--ease)}
+.faq-item.open .faq-a{max-height:320px;opacity:1;padding-bottom:24px}
+/* Marquee: pausa no hover */
+.marquee:hover .marquee-track{animation-play-state:paused}
+/* CTA final: entrada própria */
+.final h2,.final p,.final .hero-ctas,.final .rule{opacity:0;transform:translateY(30px);
+  transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.final.in-view h2{opacity:1;transform:none;transition-delay:.15s}
+.final.in-view .rule{opacity:1;transform:none}
+.final.in-view p{opacity:1;transform:none;transition-delay:.3s}
+.final.in-view .hero-ctas{opacity:1;transform:none;transition-delay:.45s}
+/* WhatsApp flutuante: entrada + pulso discreto */
+.wa-float{opacity:0;transform:translateY(24px) scale(.85);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.wa-float.show{opacity:1;transform:none}
+.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(34,197,94,.65);
+  animation:pfPulse 2.8s ease-out infinite}
+@media(prefers-reduced-motion:reduce){
+  .line,.hero-sub,.hero-ctas,.hero-meta,.hero-card,.stagger>*,
+  .final h2,.final p,.final .hero-ctas,.final .rule,.wa-float{
+    opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  .hero::before,.logo::after,.pf-btn::after,.wa-float::after{animation:none!important}
+  .btn,.service,.step,.inc,.segments span,.pf-card{transition:none!important}
+}
 </style>
+<noscript><style>.line,.hero-sub,.hero-ctas,.hero-meta,.hero-card,.stagger>*,.final h2,.final p,.final .hero-ctas,.final .rule,.wa-float,.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -352,7 +448,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
     <div class="wrap hero-inner">
       <div class="hero-top">
         <div>
-          <h1>Impulsione sua <span class="silver">marca.</span><br>Atraia <span class="blue">clientes.</span><br>Destaque sua empresa.</h1>
+          <h1><span class="line-mask"><span class="line">Impulsione sua <span class="silver">marca.</span></span></span><span class="line-mask"><span class="line">Atraia <span class="blue">clientes.</span></span></span><span class="line-mask"><span class="line">Destaque sua empresa.</span></span></h1>
           <p class="hero-sub">A DRV Digital une <strong>gestão de tráfego pago</strong> e <strong>produção audiovisual profissional</strong> para transformar o Instagram da sua empresa em uma máquina de atrair clientes — com estratégia, conteúdo e campanha trabalhando juntos.</p>
           <div class="hero-ctas">
             <a class="btn btn-blue" href="https://wa.me/5562984010813" target="_blank" rel="noopener">
@@ -392,7 +488,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
         <p>Nada de post solto sem direção. Cada serviço abaixo faz parte de um mesmo plano: posicionar sua marca, produzir conteúdo de alto nível e colocar esse conteúdo na frente de quem pode comprar de você.</p>
       </div>
 
-      <div class="services reveal">
+      <div class="services reveal stagger">
         <article class="service">
           <span class="num">/ 01</span>
           <div>
@@ -483,7 +579,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
         <h2>Trabalhos que <em>falam por nós</em></h2>
         <p>Uma seleção de vídeos produzidos pela DRV: depoimentos, cobertura de eventos e conteúdo para redes sociais. Toque em um vídeo para assistir.</p>
       </div>
-      <div class="pf-grid reveal">
+      <div class="pf-grid reveal stagger">
         <article class="pf-card">
           <button class="pf-play" type="button" data-drive="11Ayu4RWKJY38Wqi7bLncS2NqKFrQM6uw" aria-label="Assistir: Depoimento em vídeo" style="background-image:linear-gradient(180deg,rgba(5,6,7,.05),rgba(5,6,7,.72)),url('https://lh3.googleusercontent.com/drive-storage/AJQWtBNseHwX_nj-aT5a3ClSNHaiNJfqPcYB29HP68BKs7vf03fiPssPS2jkGCDZqv12tI9ayuWwZvzarf6FHtkDm4KrzVOJW14RYge5_ffU=w720')">
             <span class="pf-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
@@ -529,7 +625,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
   <section style="padding-top:0">
     <div class="wrap">
       <div class="insight reveal">
-        <div class="big">7,8%</div>
+        <div class="big" data-count="7.8" data-suffix="%">7,8%</div>
         <div>
           <h3>Do faturamento das empresas é destinado ao marketing</h3>
           <p>Esse foi o percentual médio apontado pela Gartner. Enquanto algumas empresas veem marketing como custo, as que crescem tratam como investimento — e colocam esse investimento para trabalhar com estratégia, conteúdo e tráfego.</p>
@@ -547,7 +643,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
         <h2>Do primeiro papo ao <em>relatório do mês</em></h2>
         <p>Um processo simples e organizado, para você acompanhar tudo sem precisar entender de marketing.</p>
       </div>
-      <div class="process reveal">
+      <div class="process reveal stagger">
         <div class="step"><span class="n">PASSO 01</span><h3>Diagnóstico</h3><p>Entendemos seu negócio, seu público, seus concorrentes e o que o seu Instagram precisa hoje.</p></div>
         <div class="step"><span class="n">PASSO 02</span><h3>Estratégia</h3><p>Montamos o planejamento: calendário editorial, roteiros, campanhas e metas do mês.</p></div>
         <div class="step"><span class="n">PASSO 03</span><h3>Produção &amp; campanhas</h3><p>Captação dos vídeos, edição, artes e anúncios no ar — tudo executado pela equipe DRV.</p></div>
@@ -556,7 +652,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
 
       <div style="margin-top:64px" class="reveal">
         <span class="kicker">Gestão completa inclui</span>
-        <div class="included">
+        <div class="included stagger reveal">
           <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Planejamento por marca</b><span>Estratégia desenhada para o seu momento e o seu público.</span></div></div>
           <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Calendário editorial</b><span>Conteúdo organizado para o mês inteiro, sem improviso.</span></div></div>
           <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Roteiros, captação e edição</b><span>Vídeos produzidos de ponta a ponta pela DRV.</span></div></div>
@@ -576,7 +672,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
         <h2>Feito para negócios que vivem de <em>cliente local</em></h2>
         <p>Se a sua empresa depende de agenda, mesa, balcão ou vitrine cheia, o digital certo coloca cliente na sua porta. Estes são os segmentos que a DRV mais atende:</p>
       </div>
-      <div class="segments reveal">
+      <div class="segments reveal stagger">
         <span>Clínicas &amp; Estética</span>
         <span>Salões &amp; Barbearias</span>
         <span>Restaurantes &amp; Cafés</span>
@@ -601,7 +697,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
         <span class="kicker">Dúvidas frequentes</span>
         <h2>Perguntas de quem está <em>começando</em></h2>
       </div>
-      <div class="faq reveal">
+      <div class="faq reveal stagger">
         <div class="faq-item">
           <button class="faq-q" aria-expanded="false">A DRV atende empresas de qualquer lugar?<span class="icon">+</span></button>
           <div class="faq-a">Sim. A gestão de tráfego, estratégia e conteúdo é feita de forma 100% online para empresas de qualquer lugar do Brasil.</div>
@@ -719,11 +815,92 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
     });
   });
 
+
+  // Animações premium
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(function(){ document.body.classList.add('loaded'); });
+
+  // Contador animado (só número real já presente no conteúdo: 7,8% Gartner)
+  var counter = document.querySelector('[data-count]');
+  if(counter && 'IntersectionObserver' in window && !reduceMotion){
+    var target = parseFloat(counter.getAttribute('data-count'));
+    var suffix = counter.getAttribute('data-suffix') || '';
+    var cio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        cio.unobserve(counter);
+        var t0 = null, dur = 1600;
+        function tick(ts){
+          if(!t0) t0 = ts;
+          var k = Math.min((ts - t0) / dur, 1);
+          var ease = 1 - Math.pow(1 - k, 4);
+          counter.textContent = (target * ease).toFixed(1).replace('.', ',') + suffix;
+          if(k < 1) requestAnimationFrame(tick);
+        }
+        requestAnimationFrame(tick);
+      });
+    }, {threshold:.4});
+    cio.observe(counter);
+  }
+
+  // Brilho dos botões seguindo o cursor
+  if(window.matchMedia('(hover: hover)').matches && !reduceMotion){
+    document.querySelectorAll('.btn').forEach(function(b){
+      b.addEventListener('pointermove', function(ev){
+        var r = b.getBoundingClientRect();
+        b.style.setProperty('--mx', ((ev.clientX - r.left) / r.width * 100) + '%');
+        b.style.setProperty('--my', ((ev.clientY - r.top) / r.height * 100) + '%');
+      });
+    });
+  }
+
+  // CTA final + botão flutuante entram em cena
+  var finalCta = document.querySelector('.final');
+  var waFloat = document.querySelector('.wa-float');
+  if('IntersectionObserver' in window && !reduceMotion){
+    if(finalCta){
+      var fio = new IntersectionObserver(function(es){
+        es.forEach(function(e){ if(e.isIntersecting){ finalCta.classList.add('in-view'); fio.unobserve(finalCta); } });
+      }, {threshold:.25});
+      fio.observe(finalCta);
+    }
+    if(waFloat){
+      var wio = new IntersectionObserver(function(es){
+        es.forEach(function(e){ waFloat.classList.toggle('show', !e.isIntersecting); });
+      }, {threshold:0});
+      var heroEl = document.querySelector('.hero');
+      if(heroEl) wio.observe(heroEl); else waFloat.classList.add('show');
+    }
+  } else {
+    if(finalCta) finalCta.classList.add('in-view');
+    if(waFloat) waFloat.classList.add('show');
+  }
+
+  // Parallax leve do hero (grade de linhas + card) ao rolar
+  var heroGrid = document.querySelector('.hero-grid-lines');
+  var heroCard = document.querySelector('.hero-card');
+  if(heroGrid && !reduceMotion){
+    var hTick = false;
+    window.addEventListener('scroll', function(){
+      if(hTick) return; hTick = true;
+      requestAnimationFrame(function(){
+        var y = window.scrollY;
+        if(y < window.innerHeight){
+          heroGrid.style.transform = 'translateY(' + (y * .18).toFixed(1) + 'px)';
+          if(heroCard && document.body.classList.contains('loaded')){
+            heroCard.style.translate = '0 ' + (y * -.05).toFixed(1) + 'px';
+          }
+        }
+        hTick = false;
+      });
+    }, {passive:true});
+  }
+
   document.getElementById('year').textContent = new Date().getFullYear();
 })();
 
   var visuals=document.querySelectorAll('.visual');
-  if(visuals.length && !reduced){
+  if(visuals.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
     var ticking=false;
     window.addEventListener('scroll',function(){
       if(ticking) return; ticking=true;
