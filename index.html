@@ -301,6 +301,17 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
 .pf-meta small{color:var(--blue-2);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 .pf-frame{display:block;width:100%;aspect-ratio:9/14;border:0;background:#000}
 @media(min-width:900px){.pf-frame{aspect-ratio:9/13}}
+/* Portfólio: modal tela cheia (player do Drive não cabe no card pequeno) */
+.pf-modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(2,4,8,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .3s ease}
+.pf-modal[hidden]{display:none}
+.pf-modal.open{opacity:1}
+.pf-modal-box{position:relative;width:min(430px,100%,calc((100dvh - 96px)*9/16));aspect-ratio:9/16;max-height:calc(100dvh - 96px);border-radius:18px;overflow:hidden;background:#000;border:1px solid rgba(56,200,255,.35);box-shadow:0 40px 100px rgba(0,0,0,.7);transform:translateY(18px) scale(.97);transition:transform .38s cubic-bezier(.22,1,.36,1)}
+.pf-modal.open .pf-modal-box{transform:none}
+.pf-modal-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.pf-modal-close{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;z-index:2;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(10,14,22,.85);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .25s,transform .25s}
+.pf-modal-close:hover{background:rgba(0,157,255,.9);transform:scale(1.06)}
+body.pf-lock{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.pf-modal,.pf-modal-box{transition:none}}
 
 /* ---------- Animações premium (estilo Apple) ---------- */
 :root{--ease:cubic-bezier(.22,1,.36,1)}
@@ -756,6 +767,12 @@ body.loaded .hero-card{opacity:1;transform:none;transition-delay:.5s}
   </div>
 </footer>
 
+<!-- Modal do portfólio: vídeo em tela cheia -->
+<div class="pf-modal" id="pfModal" hidden role="dialog" aria-modal="true" aria-label="Vídeo do portfólio">
+  <button class="pf-modal-close" id="pfModalClose" type="button" aria-label="Fechar vídeo">&times;</button>
+  <div class="pf-modal-box" id="pfModalBox"></div>
+</div>
+
 <script>
 (function(){
   // Header on scroll
@@ -802,18 +819,38 @@ body.loaded .hero-card{opacity:1;transform:none;transition-delay:.5s}
   }
 
 
-  // Portfólio: carrega o player do Drive só no clique
+  // Portfólio: abre o vídeo em modal tela cheia (player do Drive não cabe no card)
+  var pfModal = document.getElementById('pfModal');
+  var pfBox = document.getElementById('pfModalBox');
+  var pfClose = document.getElementById('pfModalClose');
+  var pfLastFocus = null;
+  function pfOpen(el){
+    pfLastFocus = el;
+    pfBox.innerHTML = '';
+    var f = document.createElement('iframe');
+    f.src = 'https://drive.google.com/file/d/' + el.getAttribute('data-drive') + '/preview?autoplay=1';
+    f.setAttribute('allow','autoplay; fullscreen');
+    f.setAttribute('allowfullscreen','');
+    f.title = el.getAttribute('aria-label') || 'Vídeo do portfólio';
+    pfBox.appendChild(f);
+    pfModal.hidden = false;
+    document.body.classList.add('pf-lock');
+    requestAnimationFrame(function(){ pfModal.classList.add('open'); pfClose.focus(); });
+  }
+  function pfCloseModal(){
+    if(pfModal.hidden) return;
+    pfModal.classList.remove('open');
+    pfModal.hidden = true;
+    pfBox.innerHTML = ''; // remove o iframe: para o vídeo na hora
+    document.body.classList.remove('pf-lock');
+    if(pfLastFocus) pfLastFocus.focus();
+  }
   document.querySelectorAll('.pf-play').forEach(function(el){
-    el.addEventListener('click',function(){
-      var f=document.createElement('iframe');
-      f.className='pf-frame';
-      f.src='https://drive.google.com/file/d/'+el.getAttribute('data-drive')+'/preview';
-      f.setAttribute('allow','autoplay; fullscreen');
-      f.setAttribute('allowfullscreen','');
-      f.title=el.getAttribute('aria-label');
-      el.replaceWith(f);
-    });
+    el.addEventListener('click', function(){ pfOpen(el); });
   });
+  pfClose.addEventListener('click', pfCloseModal);
+  pfModal.addEventListener('click', function(ev){ if(ev.target === pfModal) pfCloseModal(); });
+  document.addEventListener('keydown', function(ev){ if(ev.key === 'Escape') pfCloseModal(); });
 
 
   // Animações premium
