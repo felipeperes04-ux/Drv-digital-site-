@@ -1,957 +1,964 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="dark" />
-<meta name="description" content="DRV Digital — Agência de marketing em Goiás. Gestão de tráfego pago, produção audiovisual profissional e estratégia de conteúdo focada em resultados." />
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-140%20-340%202488%201540%22%3E%0A%3Crect%20x%3D%22-140%22%20y%3D%22-340%22%20width%3D%222488%22%20height%3D%221540%22%20fill%3D%22%23050607%22%2F%3E%3Cdefs%3E%0A%3ClinearGradient%20id%3D%22metal%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220.25%22%20y2%3D%221%22%3E%0A%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f4f6f8%22%2F%3E%3Cstop%20offset%3D%220.28%22%20stop-color%3D%22%23c9ced6%22%2F%3E%0A%3Cstop%20offset%3D%220.5%22%20stop-color%3D%22%237d8590%22%2F%3E%3Cstop%20offset%3D%220.62%22%20stop-color%3D%22%23e8ecf0%22%2F%3E%0A%3Cstop%20offset%3D%220.82%22%20stop-color%3D%22%239aa2ac%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d7dce2%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3ClinearGradient%20id%3D%22metal2%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%0A%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23eef1f4%22%2F%3E%3Cstop%20offset%3D%220.5%22%20stop-color%3D%22%238b939e%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23cfd6dd%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3C%2Fdefs%3E%0A%3Cg%20fill%3D%22url%28%23metal%29%22%20stroke%3D%22%235b636d%22%20stroke-width%3D%223%22%3E%3Cpath%20transform%3D%22translate%280.0%2C700%29%20scale%280.4968%2C-0.4968%29%22%20d%3D%22M1393%20715Q1393%20497%201307.5%20334.5Q1222%20172%201065.5%2086.0Q909%200%20707%200H137V1409H647Q1003%201409%201198.0%201229.5Q1393%201050%201393%20715ZM1096%20715Q1096%20942%20978.0%201061.5Q860%201181%20641%201181H432V228H682Q872%20228%20984.0%20359.0Q1096%20490%201096%20715Z%22%2F%3E%3Cpath%20transform%3D%22translate%28764.8%2C700%29%20scale%280.4968%2C-0.4968%29%22%20d%3D%22M1105%200%20778%20535H432V0H137V1409H841Q1093%201409%201230.0%201300.5Q1367%201192%201367%20989Q1367%20841%201283.0%20733.5Q1199%20626%201056%20592L1437%200ZM1070%20977Q1070%201180%20810%201180H432V764H818Q942%20764%201006.0%20820.0Q1070%20876%201070%20977Z%22%2F%3E%3Cpath%20transform%3D%22translate%281529.6%2C700%29%20scale%280.4968%2C-0.4968%29%22%20d%3D%22M834%200H535L14%201409H322L612%20504Q639%20416%20686%20238L707%20324L758%20504L1047%201409H1352Z%22%2F%3E%3C%2Fg%3E%0A%3Cg%20fill%3D%22url%28%23metal2%29%22%3E%3Cpath%20transform%3D%22translate%28419.6%2C850%29%20scale%280.0674%2C-0.0674%29%22%20d%3D%22M1381%20719Q1381%20501%201296.0%20337.5Q1211%20174%201055.0%2087.0Q899%200%20695%200H168V1409H634Q992%201409%201186.5%201229.5Q1381%201050%201381%20719ZM1189%20719Q1189%20981%201045.5%201118.5Q902%201256%20630%201256H359V153H673Q828%20153%20945.5%20221.0Q1063%20289%201126.0%20417.0Q1189%20545%201189%20719Z%22%2F%3E%3Cpath%20transform%3D%22translate%28657.9%2C850%29%20scale%280.0674%2C-0.0674%29%22%20d%3D%22M189%200V1409H380V0Z%22%2F%3E%3Cpath%20transform%3D%22translate%28835.0%2C850%29%20scale%280.0674%2C-0.0674%29%22%20d%3D%22M103%20711Q103%201054%20287.0%201242.0Q471%201430%20804%201430Q1038%201430%201184.0%201351.0Q1330%201272%201409%201098L1227%201044Q1167%201164%201061.5%201219.0Q956%201274%20799%201274Q555%201274%20426.0%201126.5Q297%20979%20297%20711Q297%20444%20434.0%20289.5Q571%20135%20813%20135Q951%20135%201070.5%20177.0Q1190%20219%201264%20291V545H843V705H1440V219Q1328%20105%201165.5%2042.5Q1003%20-20%20813%20-20Q592%20-20%20432.0%2068.0Q272%20156%20187.5%20321.5Q103%20487%20103%20711Z%22%2F%3E%3Cpath%20transform%3D%22translate%281081.0%2C850%29%20scale%280.0674%2C-0.0674%29%22%20d%3D%22M189%200V1409H380V0Z%22%2F%3E%3Cpath%20transform%3D%22translate%281258.1%2C850%29%20scale%280.0674%2C-0.0674%29%22%20d%3D%22M720%201253V0H530V1253H46V1409H1204V1253Z%22%2F%3E%3Cpath%20transform%3D%22translate%281481.1%2C850%29%20scale%280.0674%2C-0.0674%29%22%20d%3D%22M1167%200%201006%20412H364L202%200H4L579%201409H796L1362%200ZM685%201265%20676%201237Q651%201154%20602%201024L422%20561H949L768%201026Q740%201095%20712%201182Z%22%2F%3E%3Cpath%20transform%3D%22translate%281711.8%2C850%29%20scale%280.0674%2C-0.0674%29%22%20d%3D%22M168%200V1409H359V156H1071V0Z%22%2F%3E%3C%2Fg%3E%0A%3Crect%20x%3D%220%22%20y%3D%22818%22%20width%3D%22353%22%20height%3D%225%22%20fill%3D%22url%28%23metal2%29%22%2F%3E%0A%3Crect%20x%3D%221855%22%20y%3D%22818%22%20width%3D%22353%22%20height%3D%225%22%20fill%3D%22url%28%23metal2%29%22%2F%3E%0A%3C%2Fsvg%3E" />
-<title>DRV Digital — Tráfego Pago & Produção Audiovisual</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DRV Digital — Tráfego Pago, Produção Audiovisual e Estratégia Digital</title>
+<meta name="description" content="A DRV Digital integra gestão de tráfego pago, produção audiovisual e estratégia digital para empresas que querem atrair clientes, fortalecer a marca e crescer com inteligência. Atendimento online para todo o Brasil.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#05070a">
+<link rel="canonical" href="https://felipeperes04-ux.github.io/Drv-digital-site-/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="DRV Digital">
+<meta property="og:title" content="DRV Digital — Transformamos estratégia em crescimento">
+<meta property="og:description" content="Tráfego pago, produção audiovisual e estratégia digital para empresas que querem atrair clientes e crescer com inteligência.">
+<meta property="og:url" content="https://felipeperes04-ux.github.io/Drv-digital-site-/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DRV Digital — Tráfego Pago e Produção Audiovisual">
+<meta name="twitter:description" content="Estratégia, anúncios e produção audiovisual integrados para gerar oportunidades reais para o seu negócio.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305070a'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='19' font-weight='800' fill='%23e8ecf0' text-anchor='middle'%3EDRV%3C/text%3E%3Crect x='14' y='47' width='36' height='3' rx='1.5' fill='%232f7bff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<!--
+  RASTREAMENTO (preparado, sem IDs fictícios):
+  Para ativar GA4 / GTM / Meta Pixel, insira os IDs reais nos blocos comentados no fim do <body>.
+  Eventos já disparados via dataLayer: clique_whatsapp, clique_instagram, abrir_video.
+  UTMs da URL são preservadas e anexadas à mensagem do WhatsApp automaticamente.
+-->
+<script>window.dataLayer=window.dataLayer||[];</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"DRV Digital","url":"https://felipeperes04-ux.github.io/Drv-digital-site-/","sameAs":["https://www.instagram.com/drvdigital_"],"description":"Gestão de tráfego pago, produção audiovisual e estratégia digital.","contactPoint":{"@type":"ContactPoint","telephone":"+55-62-98401-0813","contactType":"sales","areaServed":"BR","availableLanguage":"Portuguese"}}
+</script>
 <style>
-:root{
-  --bg:#050607;
-  --bg-2:#090b0f;
-  --panel:#0c0f14;
-  --panel-2:#10141b;
-  --line:rgba(255,255,255,.09);
-  --line-strong:rgba(255,255,255,.16);
-  --text:#f2f4f7;
-  --muted:#a7b0bd;
-  --muted-2:#7d8796;
-  --blue:#009dff;
-  --blue-2:#38c8ff;
-  --blue-dim:rgba(0,157,255,.14);
-  --silver-1:#ffffff;
-  --silver-2:#c9cfd8;
-  --silver-3:#8a929e;
-  --radius:18px;
-  --max:1180px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-html,body{overflow-x:hidden}
-body{
-  margin:0;background:var(--bg);color:var(--text);
-  font-family:"Manrope",system-ui,-apple-system,Segoe UI,sans-serif;
-  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
-}
-img{max-width:100%;display:block}
+:root{--bg:#05070a;--bg2:#090d13;--surface:#0d1219;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);--txt:#f2f5f9;--muted:#9aa7b8;--muted2:#718093;--blue:#2f7bff;--blue2:#57a8ff;--cyan:#38d6ff;--glass:rgba(255,255,255,.045);--r:20px;--max:1200px;--ease:cubic-bezier(.22,1,.36,1)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+::selection{background:var(--blue);color:#fff}
+img,svg,video,iframe{max-width:100%}
 a{color:inherit;text-decoration:none}
-button,[role="button"]{min-height:44px}
-h1,h2,h3{font-family:"Archivo",sans-serif;line-height:.98;letter-spacing:-.02em;margin:0}
-p{margin:0}
+button{font-family:inherit;cursor:pointer}
 .wrap{width:min(var(--max),100% - 40px);margin-inline:auto}
-@media(min-width:768px){.wrap{width:min(var(--max),100% - 64px)}}
-
-/* ---------- Logo (vetorial aprovada) ---------- */
-/* Largura explícita na proporção do viewBox (2288×940 ≈ 2,434): sem isso o
-   <svg> sem viewBox próprio assume a largura padrão de 300px e estoura o header no mobile */
-.logo{display:inline-flex;flex-shrink:0;min-width:0}
-.logo svg{height:40px;width:97px;max-width:100%;display:block}
-.logo.large svg{height:clamp(84px,16vw,160px);width:min(389px,38.9vw)}
-
-/* ---------- Header ---------- */
-header{
-  position:fixed;inset:0 0 auto 0;z-index:50;
-  border-bottom:1px solid transparent;transition:.25s;
-}
-header.scrolled{background:rgba(5,6,7,.88);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:72px;max-width:100%}
-.nav-actions{display:flex;gap:10px;align-items:center;flex-shrink:0;margin-left:auto}
-.nav-links{display:none;align-items:center;gap:6px}
-.nav-links a{padding:10px 14px;font-size:14.5px;font-weight:600;color:var(--muted);border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
-.nav-links a:hover{color:#fff;background:rgba(255,255,255,.06)}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  min-height:48px;padding:13px 22px;border-radius:999px;
-  font-weight:800;font-size:15px;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:.2s;
-}
-.btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 30px rgba(0,157,255,.28)}
-.btn-blue:hover{background:#0aa8ff;transform:translateY(-1px)}
-.btn-ghost{background:rgba(255,255,255,.04);border-color:var(--line-strong);color:#fff}
-.btn-ghost:hover{background:rgba(255,255,255,.09)}
-.btn-sm{min-height:44px;padding:10px 18px;font-size:14px}
-.menu-btn{
-  display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;
-  border-radius:12px;border:1px solid var(--line-strong);background:rgba(255,255,255,.04);color:#fff;cursor:pointer;
-}
-.mobile-menu{display:none;border-top:1px solid var(--line);background:rgba(5,6,7,.97);padding:10px 20px 18px}
-.mobile-menu.open{display:block}
-.mobile-menu a{display:flex;align-items:center;min-height:48px;padding:10px 6px;font-weight:700;border-bottom:1px solid var(--line);color:var(--text)}
-.mobile-menu a:last-of-type{border-bottom:0}
-@media(min-width:900px){.nav-links{display:flex}.menu-btn{display:none}.mobile-menu{display:none!important}}
-/* Header mobile: logo à esquerda + botão inteiro, sem corte nem overflow */
-@media(max-width:899px){
-  .nav{gap:10px}
-  .logo svg{height:36px;width:88px}
-  .nav-actions{gap:8px}
-  .nav-actions .btn-sm{padding:10px 14px;font-size:13.5px}
-  .menu-btn{width:42px;height:42px;flex-shrink:0}
-}
-@media(max-width:380px){
-  .wrap{width:calc(100% - 32px)}
-  .logo svg{height:32px;width:78px}
-  .nav-actions .btn-sm{padding:9px 12px;font-size:13px}
-  .menu-btn{width:40px;height:40px}
-}
-
-/* ---------- Hero ---------- */
-.hero{position:relative;padding:138px 0 0;overflow:hidden}
-.hero::before{
-  content:"";position:absolute;inset:0;
-  background:
-    radial-gradient(700px 380px at 85% -5%,rgba(0,157,255,.20),transparent 65%),
-    radial-gradient(600px 400px at -10% 30%,rgba(0,157,255,.07),transparent 60%);
-  pointer-events:none;
-}
-.hero-grid-lines{
-  position:absolute;inset:0;opacity:.35;pointer-events:none;
-  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
-  background-size:72px 72px;
-  mask-image:linear-gradient(180deg,black 0%,transparent 78%);
-  -webkit-mask-image:linear-gradient(180deg,black 0%,transparent 78%);
-}
-.hero-inner{position:relative}
-.hero-top{display:grid;gap:36px}
-@media(min-width:980px){.hero-top{grid-template-columns:1.15fr .85fr;align-items:end;gap:48px}}
-.pill{
-  display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line-strong);
-  border-radius:999px;font-size:13px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.03);width:fit-content;
-}
-.pill i{width:7px;height:7px;border-radius:50%;background:var(--blue-2);box-shadow:0 0 12px var(--blue-2);flex-shrink:0}
-.hero h1{font-size:clamp(42px,7.2vw,76px);font-weight:900;text-transform:uppercase;margin-top:20px}
-.hero h1 .silver{
-  background:linear-gradient(180deg,#fff 0%,#dfe4eb 30%,#98a1ae 55%,#f2f4f7 78%,#828b98 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.hero h1 .blue{color:var(--blue-2)}
-.hero-sub{margin-top:20px;font-size:clamp(16.5px,2vw,19px);color:var(--muted);max-width:560px;line-height:1.65}
-.hero-sub strong{color:#fff}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:var(--muted-2);font-size:13.5px;font-weight:600}
-.hero-meta span{display:inline-flex;align-items:center;gap:7px}
-.hero-meta svg{color:var(--blue-2);flex-shrink:0}
-.hero-card{
-  border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--panel);
-  position:relative;
-}
-.hero-card img{width:100%;height:100%;min-height:300px;object-fit:cover;aspect-ratio:4/3.4}
-.hero-card figcaption{
-  position:absolute;left:14px;right:14px;bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;
-  background:rgba(5,6,7,.78);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:12px 14px;
-}
-.hero-card figcaption b{font-family:"Archivo",sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;display:block;line-height:1.3}
-.hero-card figcaption small{color:var(--muted);font-size:12.5px}
-.hero-card .tag{font-family:"Archivo",sans-serif;font-weight:800;font-size:12px;color:var(--blue-2);border:1px solid rgba(56,200,255,.4);padding:6px 10px;border-radius:999px;white-space:nowrap}
-
-/* Marquee */
-.marquee{margin-top:56px;border-block:1px solid var(--line);background:var(--bg-2);overflow:hidden;padding:15px 0}
-.marquee-track{display:flex;gap:0;width:max-content;animation:scroll 30s linear infinite}
-.marquee span{
-  font-family:"Archivo",sans-serif;font-weight:800;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
-  padding:0 18px;white-space:nowrap;display:inline-flex;align-items:center;gap:36px;
-}
-.marquee span::after{content:"";width:6px;height:6px;background:var(--blue);border-radius:50%;flex-shrink:0}
-@keyframes scroll{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
-
-/* ---------- Sections ---------- */
-section{padding:84px 0}
-@media(min-width:900px){section{padding:110px 0}}
-.sec-head{max-width:720px}
-.sec-head h2{font-size:clamp(32px,4.6vw,52px);font-weight:900;text-transform:uppercase;margin-top:14px}
-.sec-head h2 em{font-style:normal;color:var(--blue-2)}
-.sec-head p{margin-top:16px;color:var(--muted);font-size:17px}
-.kicker{font-family:"Archivo",sans-serif;font-size:12.5px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--blue-2);display:inline-flex;align-items:center;gap:10px}
-.kicker::before{content:"";width:26px;height:1px;background:var(--blue)}
-
-/* Services */
-.services{margin-top:48px;border-top:1px solid var(--line)}
-.service{
-  display:grid;gap:14px;padding:30px 4px;border-bottom:1px solid var(--line);transition:.2s;
-}
-@media(min-width:860px){.service{grid-template-columns:74px 1fr 1.1fr auto;align-items:start;gap:28px;padding:38px 8px}}
-.service:hover{background:linear-gradient(90deg,rgba(0,157,255,.05),transparent 70%)}
-.service .num{font-family:"Archivo",sans-serif;font-weight:900;font-size:15px;color:var(--blue-2);padding-top:6px}
-.service h3{font-size:clamp(23px,3vw,30px);font-weight:800;text-transform:uppercase}
-.service p{color:var(--muted);font-size:15.5px;max-width:520px}
-.service ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.service ul li{font-size:12.5px;font-weight:700;color:var(--silver-2);border:1px solid var(--line-strong);padding:6px 11px;border-radius:999px}
-.service .arrow{
-  width:46px;height:46px;border-radius:50%;border:1px solid var(--line-strong);display:none;place-items:center;color:#fff;flex-shrink:0;
-}
-@media(min-width:860px){.service .arrow{display:grid}}
-.service:hover .arrow{background:var(--blue);border-color:var(--blue)}
-
-/* Split features */
-.split{display:grid;gap:34px;align-items:center}
-@media(min-width:940px){.split{grid-template-columns:1fr 1fr;gap:56px}.split.rev .split-media{order:2}}
-.split-media{border-radius:22px;overflow:hidden;border:1px solid var(--line);position:relative}
-.split-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
-.split-media::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 55%,rgba(0,157,255,.16));pointer-events:none}
-.split h2{font-size:clamp(30px,4.2vw,46px);font-weight:900;text-transform:uppercase;margin-top:14px}
-.split h2 em{font-style:normal;color:var(--blue-2)}
-.split .lead{margin-top:16px;color:var(--muted);font-size:16.5px}
-.checks{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:13px}
-.checks li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:var(--silver-2)}
-.checks li b{color:#fff}
-.checks svg{flex-shrink:0;margin-top:3px;color:var(--blue-2)}
-.alt{background:var(--bg-2);border-block:1px solid var(--line)}
-
-/* Insight */
-.insight{
-  border:1px solid var(--line);border-radius:24px;background:
-  radial-gradient(600px 300px at 100% 0%,rgba(0,157,255,.16),transparent 60%),var(--panel);
-  padding:clamp(28px,5vw,52px);display:grid;gap:28px;
-}
-@media(min-width:900px){.insight{grid-template-columns:auto 1fr;align-items:center;gap:52px}}
-.insight .big{
-  font-family:"Archivo",sans-serif;font-weight:900;font-size:clamp(72px,11vw,128px);line-height:.9;letter-spacing:-.03em;
-  background:linear-gradient(180deg,#fff,#c9cfd8 45%,#7e8794);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.insight h3{font-size:clamp(22px,3vw,30px);font-weight:800;text-transform:uppercase;line-height:1.12}
-.insight p{margin-top:12px;color:var(--muted);max-width:560px}
-.insight small{display:block;margin-top:14px;color:var(--muted-2);font-size:12.5px}
-
-/* Process */
-.process{display:grid;gap:14px;margin-top:48px}
-@media(min-width:760px){.process{grid-template-columns:1fr 1fr}}
-@media(min-width:1080px){.process{grid-template-columns:repeat(4,1fr)}}
-.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
-.step .n{font-family:"Archivo",sans-serif;font-weight:900;font-size:13px;color:var(--blue-2);letter-spacing:.14em}
-.step h3{font-size:19px;font-weight:800;text-transform:uppercase;margin-top:14px;line-height:1.15}
-.step p{margin-top:10px;color:var(--muted);font-size:14.5px}
-
-/* Segments */
-.segments{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
-.segments span{
-  font-family:"Archivo",sans-serif;font-weight:700;font-size:14.5px;letter-spacing:.02em;
-  border:1px solid var(--line-strong);border-radius:999px;padding:12px 18px;min-height:44px;display:inline-flex;align-items:center;background:rgba(255,255,255,.02);
-}
-.segments span:hover{border-color:rgba(56,200,255,.55);color:var(--blue-2)}
-
-/* Included */
-.included{display:grid;gap:14px;margin-top:44px}
-@media(min-width:820px){.included{grid-template-columns:1fr 1fr}}
-.inc{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.inc svg{flex-shrink:0;color:var(--blue-2);margin-top:2px}
-.inc b{display:block;font-size:15.5px}
-.inc span{color:var(--muted);font-size:14px}
-
+section{position:relative;padding:clamp(72px,10vw,128px) 0}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--blue2)}
+.kicker::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--blue))}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;font-weight:800}
+h2{font-size:clamp(1.9rem,4.6vw,3.1rem);margin:16px 0 18px}
+h2 em{font-style:normal;background:linear-gradient(92deg,#fff 20%,var(--blue2) 75%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(1rem,1.6vw,1.13rem);max-width:680px}
+.sec-head{margin-bottom:clamp(36px,5vw,56px)}
+.sec-head.center{text-align:center}.sec-head.center .lead{margin-inline:auto}
+.sec-head.center .kicker::after{content:"";width:26px;height:1px;background:linear-gradient(90deg,var(--blue),transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .35s var(--ease),box-shadow .35s,background .35s,border-color .35s;position:relative;overflow:hidden;will-change:transform;text-align:center}
+.btn svg{flex:none}
+.btn-primary{background:linear-gradient(135deg,#3d8bff,#1f63e8);color:#fff;box-shadow:0 10px 34px -8px rgba(47,123,255,.65),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-primary::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 42px -8px rgba(47,123,255,.8),inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-primary:hover::after{transform:translateX(120%)}
+.btn-ghost{background:var(--glass);border-color:var(--line2);color:var(--txt);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:rgba(87,168,255,.55);background:rgba(47,123,255,.08)}
+.btn:active{transform:scale(.98)}
+header{position:fixed;inset:0 0 auto;z-index:100;border-bottom:1px solid transparent;transition:background .4s,border-color .4s}
+header.scrolled{background:rgba(5,7,10,.72);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px;transition:height .4s var(--ease)}
+header.scrolled .nav{height:60px}
+.logo{display:flex;align-items:center;flex:none}
+.logo svg{width:104px;height:auto;display:block;transition:width .4s var(--ease)}
+header.scrolled .logo svg{width:88px}
+.menu{display:flex;gap:32px;font-size:.93rem;font-weight:500;color:var(--muted)}
+.menu a{position:relative;padding:6px 0;transition:color .3s}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--blue2);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.menu a:hover{color:#fff}.menu a:hover::after{transform:scaleX(1);transform-origin:left}
+.nav-cta{padding:11px 22px;font-size:.88rem}
+.burger{display:none;background:var(--glass);border:1px solid var(--line2);border-radius:12px;width:46px;height:46px;align-items:center;justify-content:center;flex:none;color:#fff}
+.mobile-menu{display:none;flex-direction:column;padding:10px 20px 20px;background:rgba(5,7,10,.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
+.mobile-menu a{padding:14px 4px;font-weight:600;border-bottom:1px solid var(--line)}
+.mobile-menu a:last-child{border-bottom:0}
+.mobile-menu.open{display:flex}
+.hero{min-height:100svh;display:flex;align-items:center;padding:150px 0 96px;overflow:hidden;background:radial-gradient(900px 560px at 82% 8%,rgba(47,123,255,.17),transparent 62%),radial-gradient(700px 500px at 8% 90%,rgba(56,214,255,.07),transparent 60%),linear-gradient(180deg,#070a10,var(--bg))}
+#hero3d{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,5vw,64px);align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;background:var(--glass);border:1px solid var(--line2);backdrop-filter:blur(12px);font-size:.82rem;font-weight:600;color:#cfe2ff}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4.1rem);font-weight:900;margin:24px 0 22px}
+.hero h1 .grad{background:linear-gradient(94deg,#fff 15%,var(--blue2) 68%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{color:var(--muted);font-size:clamp(1.02rem,1.7vw,1.18rem);max-width:560px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;color:var(--muted2);font-size:.88rem;font-weight:500}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px}
+.hero-meta svg{color:var(--blue2);flex:none}
+.dash{position:relative;perspective:1200px}
+.dash-card{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line2);border-radius:24px;padding:24px;backdrop-filter:blur(20px) saturate(1.3);-webkit-backdrop-filter:blur(20px) saturate(1.3);box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 24px 60px -30px rgba(47,123,255,.45);transform-style:preserve-3d;will-change:transform}
+.dash-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:18px}
+.dash-top b{font-size:.92rem}
+.dash-top small{display:block;color:var(--muted2);font-weight:500;font-size:.76rem}
+.tag-demo{font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#bcd7ff;background:rgba(47,123,255,.14);border:1px solid rgba(87,168,255,.4);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+.kpi{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:16px;padding:14px;min-width:0}
+.kpi small{display:block;color:var(--muted2);font-size:.7rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi b{font-size:clamp(1rem,2vw,1.32rem);font-weight:800}
+.kpi span{display:block;font-size:.76rem;font-weight:700;color:#3ddc97}
+.chart-box{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:16px;padding:16px 14px 10px}
+.bars{display:flex;align-items:flex-end;gap:8px;height:70px;margin-top:16px}
+.bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--cyan),var(--blue));opacity:.85;transform-origin:bottom}
+.dash-note{color:var(--muted2);font-size:.74rem;margin-top:14px}
+.float-chip{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(13,18,25,.8);border:1px solid var(--line2);border-radius:16px;padding:12px 16px;backdrop-filter:blur(16px);box-shadow:0 24px 50px -18px rgba(0,0,0,.8);font-size:.82rem;font-weight:600;z-index:3}
+.float-chip small{display:block;color:var(--muted2);font-weight:500;font-size:.72rem}
+.float-chip .dot{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:rgba(47,123,255,.16);color:var(--blue2);flex:none}
+.chip-a{top:-24px;right:-6px}.chip-b{bottom:-22px;left:-12px}
+.scroll-hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);color:var(--muted2);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px;z-index:2}
+.scroll-hint::after{content:"";width:1px;height:36px;background:linear-gradient(180deg,var(--blue),transparent);animation:drip 2s var(--ease) infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}56%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+</style>
+<style>
+/* posicionamento */
+.position{background:linear-gradient(180deg,var(--bg),var(--bg2) 30%,var(--bg))}
+.position h2{font-size:clamp(2rem,5vw,3.6rem);max-width:900px}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:52px}
+.pillar{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;backdrop-filter:blur(10px);transition:transform .45s var(--ease),border-color .45s,background .45s;position:relative;overflow:hidden}
+.pillar::before{content:"";position:absolute;inset:0;background:radial-gradient(320px 180px at 50% -10%,rgba(47,123,255,.22),transparent 70%);opacity:0;transition:opacity .45s}
+.pillar:hover{transform:translateY(-5px);border-color:rgba(87,168,255,.45)}
+.pillar:hover::before{opacity:1}
+.pillar b{display:block;font-size:1.02rem;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px;position:relative}
+.pillar p{color:var(--muted);font-size:.92rem;position:relative}
+.pillar .num{font-size:.75rem;font-weight:800;color:var(--blue2);letter-spacing:.2em}
+/* serviços */
+.services{background:radial-gradient(800px 480px at 90% 0%,rgba(47,123,255,.1),transparent 60%),var(--bg)}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.svc{position:relative;background:linear-gradient(165deg,var(--surface),#0a0f16);border:1px solid var(--line);border-radius:26px;padding:clamp(26px,3.4vw,40px);overflow:hidden;transition:border-color .45s;transform-style:preserve-3d;will-change:transform}
+.svc::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 260px at var(--mx,80%) var(--my,-10%),rgba(47,123,255,.16),transparent 65%);opacity:0;transition:opacity .45s;pointer-events:none}
+.svc:hover{border-color:rgba(87,168,255,.4)}.svc:hover::before{opacity:1}
+.svc .idx{font-size:.8rem;font-weight:800;letter-spacing:.24em;color:var(--blue2)}
+.svc .ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:rgba(47,123,255,.12);border:1px solid rgba(87,168,255,.3);color:var(--blue2);margin:20px 0 18px}
+.svc h3{font-size:clamp(1.35rem,2.4vw,1.7rem);margin-bottom:12px}
+.svc>p{color:var(--muted);font-size:.98rem;margin-bottom:20px}
+.svc ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:9px 18px}
+.svc li{display:flex;gap:9px;align-items:flex-start;color:#c6d2e0;font-size:.9rem}
+.svc li svg{flex:none;margin-top:4px;color:var(--blue2)}
+.svc .main-tag{position:absolute;top:22px;right:22px;font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#04101f;background:linear-gradient(135deg,var(--cyan),var(--blue2));padding:6px 11px;border-radius:999px}
+.svc-cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:24px 28px;backdrop-filter:blur(10px)}
+.svc-cta p{font-weight:600}.svc-cta p small{display:block;color:var(--muted);font-weight:500}
+/* tráfego / funil 3D */
+.traffic{background:radial-gradient(900px 620px at 50% 0%,rgba(47,123,255,.14),transparent 62%),linear-gradient(180deg,var(--bg),var(--bg2) 45%,var(--bg));overflow:hidden}
+.funnel-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,72px);align-items:center;margin-top:8px}
+.funnel-scene{perspective:1100px;padding:10px 0}
+.funnel{position:relative;transform-style:preserve-3d;transform:rotateX(14deg);display:flex;flex-direction:column;align-items:center;gap:10px}
+.f-layer{position:relative;height:64px;display:flex;align-items:center;justify-content:center;gap:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;color:#eaf3ff;background:linear-gradient(180deg,rgba(87,168,255,.34),rgba(47,123,255,.1));border:1px solid rgba(120,190,255,.5);clip-path:polygon(0 0,100% 0,94% 100%,6% 100%);backdrop-filter:blur(6px);box-shadow:0 18px 40px -18px rgba(47,123,255,.55);transition:filter .4s}
+.f-layer:hover{filter:brightness(1.35)}
+.f-layer:nth-child(1){width:100%}.f-layer:nth-child(2){width:86%}.f-layer:nth-child(3){width:72%}.f-layer:nth-child(4){width:58%}.f-layer:nth-child(5){width:46%;background:linear-gradient(180deg,rgba(56,214,255,.5),rgba(47,123,255,.22))}
+.f-beam{position:absolute;left:50%;top:-14px;bottom:-14px;width:2px;transform:translateX(-50%);background:linear-gradient(180deg,transparent,var(--cyan),transparent);opacity:.55;filter:blur(.4px)}
+.steps{display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:52px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);transition:padding-left .4s var(--ease)}
+.step:last-child{border-bottom:0}
+.step:hover{padding-left:8px}
+.step .n{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:.9rem;color:var(--blue2);background:rgba(47,123,255,.1);border:1px solid rgba(87,168,255,.32)}
+.step h3{font-size:1.08rem;margin-bottom:4px}
+.step p{color:var(--muted);font-size:.94rem}
+/* audiovisual / portfólio */
+.av{background:linear-gradient(180deg,var(--bg),#070a10 40%,var(--bg))}
+.cat-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.cat{padding:9px 18px;border-radius:999px;border:1px solid var(--line2);background:var(--glass);color:var(--muted);font-weight:600;font-size:.88rem;transition:all .35s}
+.cat:hover{color:#fff;border-color:rgba(87,168,255,.5)}
+.cat.active{background:linear-gradient(135deg,#3d8bff,#1f63e8);color:#fff;border-color:transparent;box-shadow:0 8px 26px -8px rgba(47,123,255,.7)}
+.pf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pf-card{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--surface);transition:transform .5s var(--ease),border-color .5s,opacity .4s}
+.pf-card:hover{transform:translateY(-5px);border-color:rgba(87,168,255,.45)}
+.pf-card.hide{display:none}
+.pf-play{position:relative;display:block;width:100%;aspect-ratio:4/5;border:0;padding:0;background-size:cover;background-position:center;text-align:left;color:#fff;overflow:hidden}
+.pf-play::before{content:"";position:absolute;inset:0;background:inherit;background-size:cover;background-position:center;transition:transform .8s var(--ease)}
+.pf-card:hover .pf-play::before{transform:scale(1.07)}
+.pf-play::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,10,.02) 40%,rgba(5,7,10,.82))}
+.pf-btn{position:absolute;z-index:2;top:50%;left:50%;transform:translate(-50%,-58%);width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:rgba(47,123,255,.92);box-shadow:0 14px 36px -8px rgba(47,123,255,.85);transition:transform .4s var(--ease)}
+.pf-btn::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid rgba(87,168,255,.55);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(.85);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+.pf-card:hover .pf-btn{transform:translate(-50%,-58%) scale(1.1)}
+.pf-meta{position:absolute;z-index:2;left:20px;right:20px;bottom:18px}
+.pf-meta b{display:block;font-size:1.02rem;line-height:1.3}
+.pf-meta small{color:var(--blue2);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.7rem}
+.cases{margin-top:26px;background:var(--glass);border:1px dashed rgba(87,168,255,.35);border-radius:var(--r);padding:28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;backdrop-filter:blur(10px)}
+.cases h3{font-size:1.15rem;margin-bottom:6px}
+.cases p{color:var(--muted);font-size:.95rem;max-width:640px}
+/* método */
+.method{background:radial-gradient(760px 460px at 8% 0%,rgba(47,123,255,.1),transparent 60%),var(--bg)}
+.method-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:step}
+.m-step{position:relative;background:linear-gradient(170deg,var(--surface),#0a0f16);border:1px solid var(--line);border-radius:var(--r);padding:28px 22px;overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.m-step:hover{transform:translateY(-6px);border-color:rgba(87,168,255,.45)}
+.m-step .big{font-size:3rem;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(87,168,255,.5);margin-bottom:18px}
+.m-step h3{font-size:1.05rem;margin-bottom:8px}
+.m-step p{color:var(--muted);font-size:.9rem}
+.m-step::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan));transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.m-step:hover::after{transform:scaleX(1)}
+/* segmentos + diferenciais */
+.segments{background:linear-gradient(180deg,var(--bg),var(--bg2) 50%,var(--bg))}
+.seg-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.seg{display:flex;flex-direction:column;gap:12px;background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:22px 18px;font-weight:600;font-size:.95rem;backdrop-filter:blur(8px);transition:transform .4s var(--ease),border-color .4s,background .4s}
+.seg svg{color:var(--blue2)}
+.seg:hover{transform:translateY(-4px);border-color:rgba(87,168,255,.45);background:rgba(47,123,255,.06)}
+.diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.diff{background:linear-gradient(165deg,var(--surface),#0a0f16);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;transition:transform .45s var(--ease),border-color .45s}
+.diff:hover{transform:translateY(-5px);border-color:rgba(87,168,255,.45)}
+.diff .ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:rgba(47,123,255,.12);border:1px solid rgba(87,168,255,.3);color:var(--blue2);margin-bottom:16px}
+.diff h3{font-size:1.05rem;margin-bottom:8px}
+.diff p{color:var(--muted);font-size:.92rem}
 /* FAQ */
-.faq{margin-top:44px;border-top:1px solid var(--line);max-width:860px}
-.faq-item{border-bottom:1px solid var(--line)}
-.faq-q{
-  width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;
-  background:none;border:0;color:#fff;font-family:"Archivo",sans-serif;font-weight:700;font-size:17px;
-  padding:22px 4px;cursor:pointer;min-height:56px;
+.faq-list{max-width:820px;margin-inline:auto;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:var(--glass);border:1px solid var(--line);border-radius:18px;overflow:hidden;backdrop-filter:blur(8px);transition:border-color .4s}
+.faq-item[open]{border-color:rgba(87,168,255,.45)}
+.faq-item summary{list-style:none;cursor:pointer;padding:22px 26px;font-weight:700;font-size:1rem;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .plus{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(47,123,255,.12);color:var(--blue2);transition:transform .45s var(--ease)}
+.faq-item[open] summary .plus{transform:rotate(45deg)}
+.faq-item .ans{padding:0 26px 24px;color:var(--muted);font-size:.96rem}
+/* CTA final + rodapé */
+.final{overflow:hidden;background:radial-gradient(900px 560px at 50% 110%,rgba(47,123,255,.28),transparent 65%),linear-gradient(180deg,var(--bg),#070b12)}
+.final-box{text-align:center;max-width:820px;margin-inline:auto;position:relative;z-index:2}
+.final-box .logo-big svg{width:min(300px,62vw);height:auto;margin:0 auto 34px;display:block;filter:drop-shadow(0 18px 44px rgba(47,123,255,.35))}
+.final h2{font-size:clamp(2.1rem,5.4vw,3.6rem)}
+.final .lead{margin:0 auto 38px}
+.final .btn{padding:19px 42px;font-size:1.02rem;letter-spacing:.04em}
+footer{border-top:1px solid var(--line);background:#04060a;padding:64px 0 34px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:44px}
+.foot-grid .logo svg{width:128px}
+.foot-grid p{color:var(--muted);font-size:.92rem;margin-top:16px;max-width:300px}
+.foot-grid h4{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted2);margin-bottom:16px}
+.foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.foot-grid ul a{color:var(--muted);font-size:.94rem;transition:color .3s}
+.foot-grid ul a:hover{color:#fff}
+.foot-bottom{border-top:1px solid var(--line);padding-top:26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;color:var(--muted2);font-size:.85rem}
+/* whatsapp flutuante + modal */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:90;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#22c55e;box-shadow:0 16px 38px -10px rgba(34,197,94,.75);opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:all .5s var(--ease)}
+.wa-float.show{opacity:1;transform:none;pointer-events:auto}
+.wa-float:hover{transform:scale(1.08)}
+.modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(3,5,8,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.modal.open{display:flex}
+.modal-box{position:relative;width:min(430px,100%);aspect-ratio:9/16;max-height:88svh;border-radius:22px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 50px 110px -30px rgba(0,0,0,.9),0 30px 70px -30px rgba(47,123,255,.5);background:#000}
+.modal-box iframe{width:100%;height:100%;border:0;display:block}
+.modal-close{position:absolute;top:14px;right:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:rgba(5,7,10,.75);color:#fff;display:grid;place-items:center;backdrop-filter:blur(10px)}
+.modal-close:hover{background:rgba(47,123,255,.85)}
+/* reveal (fallback sem JS: visível) */
+.js .reveal{opacity:0;transform:translateY(34px)}
+.js .reveal.in{opacity:1;transform:none;transition:opacity .9s var(--ease),transform .9s var(--ease)}
+/* responsivo */
+@media(max-width:1020px){
+  .menu{display:none}.burger{display:flex}
+  .hero-grid{grid-template-columns:1fr}
+  .dash{max-width:560px}
+  .pillars{grid-template-columns:repeat(2,1fr)}
+  .funnel-wrap{grid-template-columns:1fr}
+  .method-grid{grid-template-columns:repeat(2,1fr)}
+  .seg-grid{grid-template-columns:repeat(3,1fr)}
+  .diff-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
 }
-.faq-q .icon{flex-shrink:0;width:34px;height:34px;border-radius:50%;border:1px solid var(--line-strong);display:grid;place-items:center;font-size:19px;font-weight:400;transition:.25s;color:var(--blue-2)}
-.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--blue);color:#fff;border-color:var(--blue)}
-.faq-a{display:none;padding:0 4px 24px;color:var(--muted);font-size:15.5px;max-width:680px}
-.faq-item.open .faq-a{display:block}
-
-/* Final CTA */
-.final{padding:90px 0 100px;text-align:center;position:relative;overflow:hidden}
-.final::before{content:"";position:absolute;inset:0;background:radial-gradient(640px 320px at 50% 110%,rgba(0,157,255,.22),transparent 65%);pointer-events:none}
-.final .logo{position:relative}
-.final h2{position:relative;font-size:clamp(32px,5.4vw,58px);font-weight:900;text-transform:uppercase;max-width:820px;margin:28px auto 0}
-.final h2 em{font-style:normal;color:var(--blue-2)}
-.final p{position:relative;margin:18px auto 0;color:var(--muted);max-width:520px;font-size:17px}
-.final .hero-ctas{position:relative;justify-content:center}
-.final .rule{width:min(420px,80%);height:1px;margin:26px auto 0;background:linear-gradient(90deg,transparent,var(--silver-3),var(--blue),var(--silver-3),transparent)}
-
-/* Footer */
-footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34px}
-.foot{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-start}
-.foot nav{display:flex;flex-wrap:wrap;gap:4px 8px}
-.foot nav a{padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;font-size:14.5px;font-weight:600;color:var(--muted)}
-.foot nav a:hover{color:#fff}
-.foot-bottom{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;color:var(--muted-2);font-size:13px}
-
-/* Reveal — content is visible by default; the animation only plays when JS marks it in view */
-.reveal{opacity:1}
-.reveal.in{animation:fadeUp .65s ease both}
-@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@media(prefers-reduced-motion:reduce){.reveal.in{animation:none}html{scroll-behavior:auto}}
-
-.visual{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.09);box-shadow:0 30px 80px rgba(0,0,0,.55)}
-.visual svg{display:block;width:100%;height:auto}
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#22c55e;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 32px rgba(0,0,0,.5);transition:transform .25s ease}
-.wa-float:hover{transform:translateY(-3px) scale(1.05)}
-.reveal{opacity:0;transform:translateY(36px) scale(.985);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
-.reveal.in{opacity:1;transform:none;animation:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
-
-/* Portfólio */
-.pf-grid{display:grid;gap:16px;margin-top:44px;grid-template-columns:repeat(2,1fr)}
-@media(min-width:900px){.pf-grid{grid-template-columns:repeat(3,1fr);gap:20px}}
-.pf-card{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--panel);transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s}
-.pf-card:hover{transform:translateY(-5px);border-color:rgba(56,200,255,.5)}
-.pf-play{position:relative;display:block;width:100%;aspect-ratio:9/14;border:0;cursor:pointer;background-color:#0b1226;background-size:cover;background-position:center;color:#fff;font-family:inherit;text-align:left;padding:0}
-@media(min-width:900px){.pf-play{aspect-ratio:9/13}}
-.pf-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(0,157,255,.92);display:grid;place-items:center;box-shadow:0 12px 34px rgba(0,0,0,.55);transition:transform .3s}
-.pf-play:hover .pf-btn{transform:translate(-50%,-50%) scale(1.1)}
-.pf-meta{position:absolute;left:16px;right:16px;bottom:14px;display:block}
-.pf-meta b{display:block;font-family:"Archivo",sans-serif;font-size:16px;line-height:1.25;text-shadow:0 2px 10px rgba(0,0,0,.8)}
-.pf-meta small{color:var(--blue-2);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.pf-frame{display:block;width:100%;aspect-ratio:9/14;border:0;background:#000}
-@media(min-width:900px){.pf-frame{aspect-ratio:9/13}}
-/* Portfólio: modal tela cheia (player do Drive não cabe no card pequeno) */
-.pf-modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(2,4,8,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .3s ease}
-.pf-modal[hidden]{display:none}
-.pf-modal.open{opacity:1}
-.pf-modal-box{position:relative;width:min(430px,100%,calc((100dvh - 96px)*9/16));aspect-ratio:9/16;max-height:calc(100dvh - 96px);border-radius:18px;overflow:hidden;background:#000;border:1px solid rgba(56,200,255,.35);box-shadow:0 40px 100px rgba(0,0,0,.7);transform:translateY(18px) scale(.97);transition:transform .38s cubic-bezier(.22,1,.36,1)}
-.pf-modal.open .pf-modal-box{transform:none}
-.pf-modal-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
-.pf-modal-close{position:absolute;top:max(14px,env(safe-area-inset-top));right:14px;z-index:2;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(10,14,22,.85);color:#fff;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:background .25s,transform .25s}
-.pf-modal-close:hover{background:rgba(0,157,255,.9);transform:scale(1.06)}
-body.pf-lock{overflow:hidden}
-@media(prefers-reduced-motion:reduce){.pf-modal,.pf-modal-box{transition:none}}
-
-/* ---------- Animações premium (estilo Apple) ---------- */
-:root{--ease:cubic-bezier(.22,1,.36,1)}
-/* Header encolhe ao rolar */
-.nav{transition:height .45s var(--ease)}
-header.scrolled .nav{height:58px}
-.logo svg{transition:height .45s var(--ease),width .45s var(--ease),filter .6s ease}
-header.scrolled .logo svg{height:32px;width:78px}
-@media(max-width:899px){header.scrolled .logo svg{height:30px;width:73px}}
-@media(max-width:380px){header.scrolled .logo svg{height:28px;width:68px}}
-/* Brilho sutil varrendo a logo (header e CTA final) */
-.logo{position:relative;overflow:hidden}
-.logo::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.35) 50%,transparent 65%);
-  transform:translateX(-130%)}
-body.loaded .logo::after{animation:logoShine 1.6s var(--ease) .5s 1}
-.final .logo::after{animation:none}
-.final.in-view .logo::after{animation:logoShine 1.8s var(--ease) .3s 1}
-@keyframes logoShine{to{transform:translateX(130%)}}
-/* Hero cinematográfico: título por linhas + entrada em cascata */
-.line-mask{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
-.line{display:block;transform:translateY(110%);transition:transform 1.05s var(--ease)}
-body.loaded .line{transform:none}
-body.loaded .line-mask:nth-child(2) .line{transition-delay:.12s}
-body.loaded .line-mask:nth-child(3) .line{transition-delay:.24s}
-.hero-sub,.hero-ctas,.hero-meta,.hero-card{opacity:0;transform:translateY(26px);
-  transition:opacity .95s var(--ease),transform .95s var(--ease)}
-body.loaded .hero-sub{opacity:1;transform:none;transition-delay:.45s}
-body.loaded .hero-ctas{opacity:1;transform:none;transition-delay:.58s}
-body.loaded .hero-meta{opacity:1;transform:none;transition-delay:.7s}
-body.loaded .hero-card{opacity:1;transform:none;transition-delay:.5s}
-/* Glow ambiente do hero respirando devagar */
-.hero::before{animation:heroGlow 9s ease-in-out infinite alternate}
-@keyframes heroGlow{from{opacity:.75}to{opacity:1}}
-/* Reveal refinado com stagger nos filhos */
-.reveal{transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.stagger>*{opacity:0;transform:translateY(28px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
-.stagger.in>*{opacity:1;transform:none}
-.stagger.in>*:nth-child(2){transition-delay:.08s}
-.stagger.in>*:nth-child(3){transition-delay:.16s}
-.stagger.in>*:nth-child(4){transition-delay:.24s}
-.stagger.in>*:nth-child(5){transition-delay:.32s}
-.stagger.in>*:nth-child(6){transition-delay:.4s}
-.stagger.in>*:nth-child(n+7){transition-delay:.48s}
-/* Botões: brilho que segue o cursor + elevação */
-.btn{position:relative;overflow:hidden;transition:transform .35s var(--ease),background .25s,box-shadow .35s}
-.btn::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;
-  background:radial-gradient(180px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.28),transparent 65%)}
-.btn:hover::before{opacity:1}
-.btn-blue:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(0,157,255,.4)}
-.btn:active{transform:translateY(0) scale(.98)}
-/* Serviços: linha desliza e seta gira no hover */
-.service{transition:background .4s,padding-left .45s var(--ease)}
-@media(min-width:860px){.service:hover{padding-left:20px}}
-.service .arrow{transition:background .35s,border-color .35s,transform .45s var(--ease)}
-.service:hover .arrow{transform:rotate(-38deg)}
-/* Cards de processo/incluídos: elevação + borda azul */
-.step,.inc{transition:transform .45s var(--ease),border-color .45s,box-shadow .45s}
-.step:hover,.inc:hover{transform:translateY(-6px);border-color:rgba(56,200,255,.45);box-shadow:0 22px 50px rgba(0,0,0,.45)}
-/* Segmentos: sobem no hover */
-.segments span{transition:transform .35s var(--ease),border-color .35s,color .35s,background .35s}
-.segments span:hover{transform:translateY(-3px);background:rgba(0,157,255,.08)}
-/* Portfólio: zoom suave da capa + play pulsante */
-.pf-play{background-size:cover;transition:background-size .8s var(--ease)}
-.pf-card:hover .pf-play{background-size:112%}
-.pf-btn{transition:transform .4s var(--ease),background .3s}
-.pf-btn::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(56,200,255,.7);
-  animation:pfPulse 2.4s ease-out infinite}
-@keyframes pfPulse{0%{transform:scale(1);opacity:.8}70%{transform:scale(1.55);opacity:0}100%{opacity:0}}
-.pf-card:hover .pf-btn{background:var(--blue)}
-/* FAQ: abertura suave */
-.faq-a{display:block;max-height:0;overflow:hidden;opacity:0;padding-top:0;padding-bottom:0;
-  transition:max-height .5s var(--ease),opacity .45s,padding .5s var(--ease)}
-.faq-item.open .faq-a{max-height:320px;opacity:1;padding-bottom:24px}
-/* Marquee: pausa no hover */
-.marquee:hover .marquee-track{animation-play-state:paused}
-/* CTA final: entrada própria */
-.final h2,.final p,.final .hero-ctas,.final .rule{opacity:0;transform:translateY(30px);
-  transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.final.in-view h2{opacity:1;transform:none;transition-delay:.15s}
-.final.in-view .rule{opacity:1;transform:none}
-.final.in-view p{opacity:1;transform:none;transition-delay:.3s}
-.final.in-view .hero-ctas{opacity:1;transform:none;transition-delay:.45s}
-/* WhatsApp flutuante: entrada + pulso discreto */
-.wa-float{opacity:0;transform:translateY(24px) scale(.85);transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.wa-float.show{opacity:1;transform:none}
-.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(34,197,94,.65);
-  animation:pfPulse 2.8s ease-out infinite}
+@media(max-width:680px){
+  .wrap{width:calc(100% - 36px)}
+  section{padding:68px 0}
+  .nav-cta{display:none}
+  .logo svg{width:88px}
+  .hero{padding:124px 0 84px;min-height:auto}
+  .hero-ctas .btn{flex:1 1 100%;padding:17px 22px}
+  .chip-a{top:-18px;right:2px}.chip-b{display:none}
+  .kpis{gap:8px}.kpi{padding:11px}
+  .svc-grid{grid-template-columns:1fr}
+  .svc ul{grid-template-columns:1fr}
+  .pf-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .pf-play{aspect-ratio:3/4}
+  .cases{grid-template-columns:1fr}
+  .method-grid{grid-template-columns:1fr}
+  .seg-grid{grid-template-columns:repeat(2,1fr)}
+  .diff-grid{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:28px}
+  .scroll-hint{display:none}
+  .f-layer{height:56px;font-size:.74rem}
+}
+@media(max-width:400px){.pf-grid{grid-template-columns:1fr}.kpi b{font-size:.95rem}}
 @media(prefers-reduced-motion:reduce){
-  .line,.hero-sub,.hero-ctas,.hero-meta,.hero-card,.stagger>*,
-  .final h2,.final p,.final .hero-ctas,.final .rule,.wa-float{
-    opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
-  .hero::before,.logo::after,.pf-btn::after,.wa-float::after{animation:none!important}
-  .btn,.service,.step,.inc,.segments span,.pf-card{transition:none!important}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .js .reveal{opacity:1;transform:none}
 }
 </style>
-<noscript><style>.line,.hero-sub,.hero-ctas,.hero-meta,.hero-card,.stagger>*,.final h2,.final p,.final .hero-ctas,.final .rule,.wa-float,.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<linearGradient id="metal" x1="0" y1="0" x2="0.25" y2="1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="metal" x1="0" y1="0" x2="0.25" y2="1">
 <stop offset="0" stop-color="#f4f6f8"/><stop offset="0.28" stop-color="#c9ced6"/>
 <stop offset="0.5" stop-color="#7d8590"/><stop offset="0.62" stop-color="#e8ecf0"/>
 <stop offset="0.82" stop-color="#9aa2ac"/><stop offset="1" stop-color="#d7dce2"/>
-</linearGradient>
-<linearGradient id="metal2" x1="0" y1="0" x2="0" y2="1">
+</linearGradient><linearGradient id="metal2" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0" stop-color="#eef1f4"/><stop offset="0.5" stop-color="#8b939e"/><stop offset="1" stop-color="#cfd6dd"/>
-</linearGradient>
-<symbol id="drv-logo" viewBox="-40 -40 2288 940"><g fill="url(#metal)" stroke="#5b636d" stroke-width="3"><path transform="translate(0.0,700) scale(0.4968,-0.4968)" d="M1393 715Q1393 497 1307.5 334.5Q1222 172 1065.5 86.0Q909 0 707 0H137V1409H647Q1003 1409 1198.0 1229.5Q1393 1050 1393 715ZM1096 715Q1096 942 978.0 1061.5Q860 1181 641 1181H432V228H682Q872 228 984.0 359.0Q1096 490 1096 715Z"/><path transform="translate(764.8,700) scale(0.4968,-0.4968)" d="M1105 0 778 535H432V0H137V1409H841Q1093 1409 1230.0 1300.5Q1367 1192 1367 989Q1367 841 1283.0 733.5Q1199 626 1056 592L1437 0ZM1070 977Q1070 1180 810 1180H432V764H818Q942 764 1006.0 820.0Q1070 876 1070 977Z"/><path transform="translate(1529.6,700) scale(0.4968,-0.4968)" d="M834 0H535L14 1409H322L612 504Q639 416 686 238L707 324L758 504L1047 1409H1352Z"/></g>
+</linearGradient></defs><symbol id="drv-logo" viewBox="-40 -40 2288 940">
+<g fill="url(#metal)" stroke="#5b636d" stroke-width="3"><path transform="translate(0.0,700) scale(0.4968,-0.4968)" d="M1393 715Q1393 497 1307.5 334.5Q1222 172 1065.5 86.0Q909 0 707 0H137V1409H647Q1003 1409 1198.0 1229.5Q1393 1050 1393 715ZM1096 715Q1096 942 978.0 1061.5Q860 1181 641 1181H432V228H682Q872 228 984.0 359.0Q1096 490 1096 715Z"/><path transform="translate(764.8,700) scale(0.4968,-0.4968)" d="M1105 0 778 535H432V0H137V1409H841Q1093 1409 1230.0 1300.5Q1367 1192 1367 989Q1367 841 1283.0 733.5Q1199 626 1056 592L1437 0ZM1070 977Q1070 1180 810 1180H432V764H818Q942 764 1006.0 820.0Q1070 876 1070 977Z"/><path transform="translate(1529.6,700) scale(0.4968,-0.4968)" d="M834 0H535L14 1409H322L612 504Q639 416 686 238L707 324L758 504L1047 1409H1352Z"/></g>
 <g fill="url(#metal2)"><path transform="translate(419.6,850) scale(0.0674,-0.0674)" d="M1381 719Q1381 501 1296.0 337.5Q1211 174 1055.0 87.0Q899 0 695 0H168V1409H634Q992 1409 1186.5 1229.5Q1381 1050 1381 719ZM1189 719Q1189 981 1045.5 1118.5Q902 1256 630 1256H359V153H673Q828 153 945.5 221.0Q1063 289 1126.0 417.0Q1189 545 1189 719Z"/><path transform="translate(657.9,850) scale(0.0674,-0.0674)" d="M189 0V1409H380V0Z"/><path transform="translate(835.0,850) scale(0.0674,-0.0674)" d="M103 711Q103 1054 287.0 1242.0Q471 1430 804 1430Q1038 1430 1184.0 1351.0Q1330 1272 1409 1098L1227 1044Q1167 1164 1061.5 1219.0Q956 1274 799 1274Q555 1274 426.0 1126.5Q297 979 297 711Q297 444 434.0 289.5Q571 135 813 135Q951 135 1070.5 177.0Q1190 219 1264 291V545H843V705H1440V219Q1328 105 1165.5 42.5Q1003 -20 813 -20Q592 -20 432.0 68.0Q272 156 187.5 321.5Q103 487 103 711Z"/><path transform="translate(1081.0,850) scale(0.0674,-0.0674)" d="M189 0V1409H380V0Z"/><path transform="translate(1258.1,850) scale(0.0674,-0.0674)" d="M720 1253V0H530V1253H46V1409H1204V1253Z"/><path transform="translate(1481.1,850) scale(0.0674,-0.0674)" d="M1167 0 1006 412H364L202 0H4L579 1409H796L1362 0ZM685 1265 676 1237Q651 1154 602 1024L422 561H949L768 1026Q740 1095 712 1182Z"/><path transform="translate(1711.8,850) scale(0.0674,-0.0674)" d="M168 0V1409H359V156H1071V0Z"/></g>
 <rect x="0" y="818" width="353" height="5" fill="url(#metal2)"/>
-<rect x="1855" y="818" width="353" height="5" fill="url(#metal2)"/></symbol></defs></svg>
-
+<rect x="1855" y="818" width="353" height="5" fill="url(#metal2)"/>
+</symbol></svg>
 <header id="header">
   <div class="wrap nav">
-    <a class="logo" href="#top" aria-label="DRV Digital — início"><svg role="img" aria-label="DRV Digital"><use href="#drv-logo"/></svg></a>
-    <nav class="nav-links" aria-label="Navegação principal">
+    <a class="logo" href="#inicio" aria-label="DRV Digital — início"><svg viewBox="-40 -40 2288 940" role="img" aria-label="DRV Digital"><use href="#drv-logo"/></svg></a>
+    <nav class="menu" aria-label="Navegação principal">
       <a href="#servicos">Serviços</a>
-      <a href="#portfolio">Portfólio</a>
-      <a href="#como-funciona">Como funciona</a>
-      <a href="#segmentos">Segmentos</a>
-      <a href="#faq">Dúvidas</a>
+      <a href="#trafego">Tráfego Pago</a>
+      <a href="#audiovisual">Audiovisual</a>
+      <a href="#metodo">Método</a>
+      <a href="#faq">Perguntas frequentes</a>
     </nav>
-    <div class="nav-actions">
-      <a class="btn btn-blue btn-sm" href="https://wa.me/5562984010813" target="_blank" rel="noopener">Falar no WhatsApp</a>
-      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
+    <a class="btn btn-primary nav-cta" data-wa="geral" href="https://wa.me/5562984010813?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DRV%20Digital%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
-  <div class="mobile-menu" id="mobileMenu">
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Menu móvel">
     <a href="#servicos">Serviços</a>
-    <a href="#como-funciona">Como funciona</a>
-    <a href="#segmentos">Segmentos</a>
-    <a href="#faq">Dúvidas</a>
-    <a href="https://www.instagram.com/drvdigital_" target="_blank" rel="noopener">Instagram — @drvdigital_</a>
-  </div>
+    <a href="#trafego">Tráfego Pago</a>
+    <a href="#audiovisual">Audiovisual</a>
+    <a href="#metodo">Método</a>
+    <a href="#faq">Perguntas frequentes</a>
+    <a data-wa="geral" href="https://wa.me/5562984010813?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DRV%20Digital%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os." target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </nav>
 </header>
 
-<main id="top">
-
-  <!-- HERO -->
-  <div class="hero">
-    <div class="hero-grid-lines"></div>
-    <div class="wrap hero-inner">
-      <div class="hero-top">
-        <div>
-          <h1><span class="line-mask"><span class="line">Impulsione sua <span class="silver">marca.</span></span></span><span class="line-mask"><span class="line">Atraia <span class="blue">clientes.</span></span></span><span class="line-mask"><span class="line">Destaque sua empresa.</span></span></h1>
-          <p class="hero-sub">A DRV Digital une <strong>gestão de tráfego pago</strong> e <strong>produção audiovisual profissional</strong> para transformar o Instagram da sua empresa em uma máquina de atrair clientes — com estratégia, conteúdo e campanha trabalhando juntos.</p>
-          <div class="hero-ctas">
-            <a class="btn btn-blue" href="https://wa.me/5562984010813" target="_blank" rel="noopener">
-              Quero atrair mais clientes
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
-          </div>
-          <div class="hero-meta">
-            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Estratégia + conteúdo + anúncios</span>
-            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Relatórios mensais</span>
-            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Marketing focado em resultados</span>
-          </div>
-        </div>
-        <figure class="hero-card" style="margin:0">
-          <div class="visual" role="img" aria-label="Visual abstrato de crescimento em azul neon e prata"><svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1226"/><stop offset=".55" stop-color="#101a3a"/><stop offset="1" stop-color="#050507"/></linearGradient><linearGradient id="b" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><rect width="640" height="420" fill="url(#g)"/><line x1="0" y1="0" x2="0" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="80" y1="0" x2="80" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="160" y1="0" x2="160" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="240" y1="0" x2="240" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="320" y1="0" x2="320" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="400" y1="0" x2="400" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="480" y1="0" x2="480" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="560" y1="0" x2="560" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="640" y1="0" x2="640" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="0" x2="640" y2="0" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="70" x2="640" y2="70" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="140" x2="640" y2="140" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="210" x2="640" y2="210" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="280" x2="640" y2="280" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="350" x2="640" y2="350" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="420" x2="640" y2="420" stroke="#ffffff" stroke-opacity=".05"/><rect x="70" y="260" width="44" height="70" rx="8" fill="url(#b)" fill-opacity="0.35"/><rect x="148" y="220" width="44" height="110" rx="8" fill="url(#b)" fill-opacity="0.48"/><rect x="226" y="240" width="44" height="90" rx="8" fill="url(#b)" fill-opacity="0.61"/><rect x="304" y="170" width="44" height="160" rx="8" fill="url(#b)" fill-opacity="0.74"/><rect x="382" y="120" width="44" height="210" rx="8" fill="url(#b)" fill-opacity="0.87"/><rect x="460" y="60" width="44" height="270" rx="8" fill="url(#b)" fill-opacity="1.0"/><polyline points="70,300 170,255 260,275 350,205 450,150 560,80" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/><circle cx="560" cy="80" r="9" fill="#38bdf8"/></svg></div>
-          <figcaption>
-            <div><b>Produção audiovisual</b><small>Captação profissional para a sua marca</small></div>
-            <span class="tag">DRV</span>
-          </figcaption>
-        </figure>
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <canvas id="hero3d" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge reveal"><i></i>Tráfego pago · Audiovisual · Estratégia</span>
+      <h1 class="reveal">Transformamos <span class="grad">estratégia</span> em crescimento para o seu negócio.</h1>
+      <p class="hero-sub reveal">Tráfego pago, produção audiovisual e estratégia digital para empresas que querem atrair clientes, fortalecer sua marca e crescer com inteligência.</p>
+      <div class="hero-ctas reveal">
+        <a class="btn btn-primary" data-wa="hero" href="https://wa.me/5562984010813?text=Ol%C3%A1!%20Quero%20atrair%20mais%20clientes.%20Pode%20me%20explicar%20como%20a%20DRV%20pode%20ajudar%20minha%20empresa%3F" target="_blank" rel="noopener">QUERO ATRAIR MAIS CLIENTES
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#servicos">CONHECER NOSSOS SERVIÇOS</a>
+      </div>
+      <div class="hero-meta reveal">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Atendimento online para todo o Brasil</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Estratégia orientada por dados</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Anúncios + vídeo no mesmo time</span>
       </div>
     </div>
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track" id="marqueeTrack">
-        <span>Tráfego Pago</span><span>Produção Audiovisual</span><span>Estratégia Digital</span><span>Conteúdo que Vende</span><span>Gestão de Redes Sociais</span><span>Reels &amp; Vídeos</span><span>Campanhas Meta Ads</span>
+    <div class="dash reveal" id="dashWrap">
+      <div class="float-chip chip-a"><span class="dot"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span>Campanha otimizada<small>Monitoramento contínuo</small></span></div>
+      <div class="dash-card" id="dashCard">
+        <div class="dash-top">
+          <div><b>Painel de performance</b><small>Visão de campanhas em tempo real</small></div>
+          <span class="tag-demo">Demonstração ilustrativa</span>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><small>Alcance</small><b data-count="48200" data-fmt="k">0</b><span>▲ em crescimento</span></div>
+          <div class="kpi"><small>Cliques</small><b data-count="3910" data-fmt="k">0</b><span>▲ tráfego qualificado</span></div>
+          <div class="kpi"><small>Conversas</small><b data-count="286">0</b><span>▲ novas oportunidades</span></div>
+        </div>
+        <div class="chart-box">
+          <svg viewBox="0 0 520 150" width="100%" height="auto" role="img" aria-label="Gráfico ilustrativo de crescimento de campanhas">
+            <defs>
+              <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f7bff" stop-opacity=".38"/><stop offset="1" stop-color="#2f7bff" stop-opacity="0"/></linearGradient>
+              <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#57a8ff"/><stop offset="1" stop-color="#38d6ff"/></linearGradient>
+            </defs>
+            <g stroke="rgba(255,255,255,.07)"><path d="M0 37H520M0 75H520M0 112H520"/></g>
+            <path id="chartArea" d="M0 128 C60 118 90 122 140 104 C190 86 220 96 270 76 C320 56 350 66 400 44 C450 22 490 26 520 12 L520 150 L0 150 Z" fill="url(#area)"/>
+            <path id="chartLine" d="M0 128 C60 118 90 122 140 104 C190 86 220 96 270 76 C320 56 350 66 400 44 C450 22 490 26 520 12" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="400" cy="44" r="5" fill="#38d6ff"/><circle cx="520" cy="12" r="5" fill="#38d6ff"/>
+          </svg>
+          <div class="bars" aria-hidden="true"><i style="height:32%"></i><i style="height:44%"></i><i style="height:38%"></i><i style="height:56%"></i><i style="height:64%"></i><i style="height:58%"></i><i style="height:78%"></i><i style="height:92%"></i></div>
+        </div>
+        <p class="dash-note">Painel demonstrativo: os números acima são ilustrativos e não representam resultados reais da DRV ou de clientes.</p>
+      </div>
+      <div class="float-chip chip-b"><span class="dot"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span>Produção audiovisual<small>Criativos que param o dedo</small></span></div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">Role</div>
+</section>
+
+<!-- POSICIONAMENTO -->
+<section class="position">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Posicionamento</span>
+      <h2>Marketing não é apenas aparecer. <em>É gerar oportunidades.</em></h2>
+      <p class="lead">Muitas empresas investem em publicações e anúncios sem planejamento, sem acompanhamento e sem uma estratégia clara. O resultado é dinheiro gasto sem saber o que realmente funciona. Nós conectamos cada etapa do marketing para transformar atenção em oportunidade comercial.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar reveal"><span class="num">01</span><b>Estratégia</b><p>Diagnóstico do negócio, do público e do mercado antes de qualquer anúncio ir ao ar.</p></article>
+      <article class="pillar reveal"><span class="num">02</span><b>Criatividade</b><p>Vídeos e criativos pensados para chamar atenção e comunicar valor em segundos.</p></article>
+      <article class="pillar reveal"><span class="num">03</span><b>Distribuição</b><p>Anúncios segmentados para colocar sua oferta na frente das pessoas certas.</p></article>
+      <article class="pillar reveal"><span class="num">04</span><b>Performance</b><p>Monitoramento, testes e otimização contínua com decisões orientadas por dados.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="services" id="servicos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Serviços</span>
+      <h2>Um time completo para <em>crescer com inteligência</em></h2>
+      <p class="lead">Estratégia, anúncios e produção audiovisual trabalhando na mesma direção: atrair clientes e fortalecer a sua marca.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal" data-tilt>
+        <span class="main-tag">Principal serviço</span>
+        <span class="idx">SERVIÇO 01</span>
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></svg></div>
+        <h3>Gestão de Tráfego Pago</h3>
+        <p>Mais do que colocar anúncios no ar, desenvolvemos estratégias para conectar empresas às pessoas certas, transformar investimentos em oportunidades e melhorar continuamente o desempenho das campanhas.</p>
+        <ul>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Gestão de Meta Ads</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Campanhas no Instagram e Facebook</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Geração de leads</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Captação de clientes</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Campanhas para negócios locais</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Segmentação estratégica</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Testes de criativos</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Otimização de campanhas</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Acompanhamento de métricas</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Relatórios de desempenho</li>
+        </ul>
+      </article>
+      <article class="svc reveal" data-tilt>
+        <span class="idx">SERVIÇO 02</span>
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="14" height="12" rx="2.5"/><path d="M16.5 10.5L21.5 7v10l-5-3.5"/></svg></div>
+        <h3>Produção Audiovisual</h3>
+        <p>Imagens que despertam atenção, histórias que conectam e vídeos desenvolvidos para valorizar marcas e fortalecer sua comunicação.</p>
+        <ul>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Captação profissional</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Vídeos comerciais</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Vídeos institucionais</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Reels</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Roteiros estratégicos</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Edição profissional</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Criativos para anúncios</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Cobertura de eventos</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Conteúdos para redes sociais</li>
+        </ul>
+      </article>
+      <article class="svc reveal" data-tilt>
+        <span class="idx">SERVIÇO 03</span>
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div>
+        <h3>Estratégia Digital</h3>
+        <p>Cada ação precisa ter um propósito. Planejamos a comunicação da sua empresa para que conteúdo, posicionamento e campanhas trabalhem na mesma direção.</p>
+        <ul>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Planejamento estratégico</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Posicionamento de marca</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Planejamento de campanhas</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Desenvolvimento de criativos</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Estratégia de comunicação</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Planejamento de conteúdo</li>
+        </ul>
+      </article>
+      <article class="svc reveal" data-tilt>
+        <span class="idx">SERVIÇO 04</span>
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></div>
+        <h3>Acompanhamento e Performance</h3>
+        <p>Decisões orientadas por dados. Acompanhamos o desempenho das ações para identificar oportunidades e aprimorar continuamente a estratégia.</p>
+        <ul>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Monitoramento de campanhas</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Análise de indicadores</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Otimização contínua</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Relatórios</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Planejamento de melhorias</li>
+        </ul>
+      </article>
+    </div>
+    <div class="svc-cta reveal">
+      <p>Não sabe por onde começar?<small>Conte o momento da sua empresa e indicamos o caminho mais direto.</small></p>
+      <a class="btn btn-primary" data-wa="servicos" href="https://wa.me/5562984010813?text=Ol%C3%A1!%20Quero%20entender%20qual%20servi%C3%A7o%20da%20DRV%20faz%20mais%20sentido%20para%20minha%20empresa." target="_blank" rel="noopener">Falar com a DRV</a>
+    </div>
+  </div>
+</section>
+<!-- TRÁFEGO PAGO -->
+<section class="traffic" id="trafego">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Tráfego Pago</span>
+      <h2>Seu próximo cliente pode estar a <em>um anúncio de distância.</em></h2>
+      <p class="lead">Um processo claro, do diagnóstico à análise de resultados, para transformar investimento em mídia em oportunidades comerciais de verdade.</p>
+    </div>
+    <div class="funnel-wrap">
+      <div class="funnel-scene reveal" aria-label="Funil de aquisição de clientes: alcance, atenção, interesse, conversão e oportunidade comercial">
+        <div class="funnel" id="funnel">
+          <div class="f-beam" aria-hidden="true"></div>
+          <div class="f-layer">Alcance</div>
+          <div class="f-layer">Atenção</div>
+          <div class="f-layer">Interesse</div>
+          <div class="f-layer">Conversão</div>
+          <div class="f-layer">Oportunidade</div>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="n">1</span><div><h3>Diagnóstico do negócio</h3><p>Entendemos seu produto, seu público, sua região e o que já foi tentado até aqui.</p></div></div>
+        <div class="step reveal"><span class="n">2</span><div><h3>Planejamento da campanha</h3><p>Definimos objetivo, segmentação, orçamento e a mensagem certa para cada público.</p></div></div>
+        <div class="step reveal"><span class="n">3</span><div><h3>Desenvolvimento dos criativos</h3><p>Vídeos e artes produzidos para parar o dedo e gerar desejo pela sua oferta.</p></div></div>
+        <div class="step reveal"><span class="n">4</span><div><h3>Configuração e publicação</h3><p>Campanhas estruturadas no Meta Ads com rastreamento e destino certo: WhatsApp, direct ou página.</p></div></div>
+        <div class="step reveal"><span class="n">5</span><div><h3>Monitoramento e otimização</h3><p>Acompanhamos os indicadores e ajustamos público, criativo e verba continuamente.</p></div></div>
+        <div class="step reveal"><span class="n">6</span><div><h3>Análise dos resultados</h3><p>Relatórios claros do que funcionou e dos próximos passos para escalar com segurança.</p></div></div>
       </div>
     </div>
   </div>
+</section>
 
-  <!-- SERVIÇOS -->
-  <section id="servicos">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">O que a DRV faz</span>
-        <h2>Tudo que sua empresa precisa para <em>crescer no digital</em></h2>
-        <p>Nada de post solto sem direção. Cada serviço abaixo faz parte de um mesmo plano: posicionar sua marca, produzir conteúdo de alto nível e colocar esse conteúdo na frente de quem pode comprar de você.</p>
-      </div>
-
-      <div class="services reveal stagger">
-        <article class="service">
-          <span class="num">/ 01</span>
-          <div>
-            <h3>Gestão de Tráfego Pago</h3>
-            <ul><li>Meta Ads</li><li>Instagram &amp; Facebook</li><li>Campanhas locais</li><li>Otimização contínua</li></ul>
-          </div>
-          <p>Anúncios planejados para o seu público e a sua cidade. A gente define objetivo, público, orçamento e criativo — e ajusta a campanha com base no que realmente traz mensagem, orçamento e venda.</p>
-          <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-        </article>
-
-        <article class="service">
-          <span class="num">/ 02</span>
-          <div>
-            <h3>Produção Audiovisual</h3>
-            <ul><li>Captação profissional</li><li>Roteiros</li><li>Edição</li><li>Reels &amp; vídeos curtos</li></ul>
-          </div>
-          <p>Videomaker em campo, roteiro pensado antes de gravar e edição profissional depois. Vídeos educativos, institucionais e de bastidores que mostram o valor do seu negócio — não só a aparência dele.</p>
-          <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-        </article>
-
-        <article class="service">
-          <span class="num">/ 03</span>
-          <div>
-            <h3>Estratégia &amp; Conteúdo</h3>
-            <ul><li>Calendário editorial</li><li>Planejamento por marca</li><li>Artes &amp; criativos</li><li>Posicionamento</li></ul>
-          </div>
-          <p>Antes de postar, a gente planeja. Calendário editorial, linha de conteúdo e criativos alinhados ao seu objetivo do mês — lançamento, agenda cheia, contratação ou fortalecimento da marca.</p>
-          <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-        </article>
-
-        <article class="service">
-          <span class="num">/ 04</span>
-          <div>
-            <h3>Acompanhamento &amp; Relatórios</h3>
-            <ul><li>Relatório mensal</li><li>Reuniões de ajuste</li><li>Análise de resultados</li></ul>
-          </div>
-          <p>Você sabe exatamente o que foi feito e o que funcionou. Relatório mensal com os números das campanhas e do conteúdo, e reuniões de alinhamento para ajustar a rota durante o mês.</p>
-          <span class="arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
-        </article>
-      </div>
+<!-- AUDIOVISUAL / PORTFÓLIO -->
+<section class="av" id="audiovisual">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Produção Audiovisual · Portfólio</span>
+      <h2>Sua marca merece ser vista <em>de outra maneira.</em></h2>
+      <p class="lead">Trabalhos reais produzidos pela DRV: depoimentos, cobertura de eventos, conteúdo para redes sociais e vídeo automotivo. Toque em um vídeo para assistir em tela cheia.</p>
     </div>
-  </section>
+    <div class="cat-row reveal" role="group" aria-label="Filtrar vídeos por categoria">
+      <button class="cat active" data-filter="todos" type="button">Todos</button>
+      <button class="cat" data-filter="Depoimento" type="button">Depoimentos</button>
+      <button class="cat" data-filter="Evento" type="button">Eventos</button>
+      <button class="cat" data-filter="Automotivo" type="button">Automotivo</button>
+      <button class="cat" data-filter="Social media" type="button">Redes sociais</button>
+      <button class="cat" data-filter="Conteúdo" type="button">Conteúdo</button>
+    </div>
+    <div class="pf-grid" id="pfGrid">
+      <article class="pf-card reveal" data-cat="Depoimento">
+        <button class="pf-play" type="button" data-drive="11Ayu4RWKJY38Wqi7bLncS2NqKFrQM6uw" data-title="Depoimento em vídeo" aria-label="Assistir: Depoimento em vídeo" style="background-image:url('https://drive.google.com/thumbnail?id=11Ayu4RWKJY38Wqi7bLncS2NqKFrQM6uw&sz=w720')">
+          <span class="pf-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="pf-meta"><b>Depoimento em vídeo</b><small>Depoimento</small></span>
+        </button>
+      </article>
+      <article class="pf-card reveal" data-cat="Evento">
+        <button class="pf-play" type="button" data-drive="1Yvnvuw-lgnUA5JOdgfDHQZNTSdlg3KdX" data-title="Cobertura de palestra" aria-label="Assistir: Cobertura de palestra" style="background-image:url('https://drive.google.com/thumbnail?id=1Yvnvuw-lgnUA5JOdgfDHQZNTSdlg3KdX&sz=w720')">
+          <span class="pf-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="pf-meta"><b>Cobertura de palestra</b><small>Evento</small></span>
+        </button>
+      </article>
+      <article class="pf-card reveal" data-cat="Automotivo">
+        <button class="pf-play" type="button" data-drive="1Tl9opVbHNIA7j-_Q6rWVMlD666gShESb" data-title="Vídeo automotivo" aria-label="Assistir: Vídeo automotivo" style="background-image:url('https://drive.google.com/thumbnail?id=1Tl9opVbHNIA7j-_Q6rWVMlD666gShESb&sz=w720')">
+          <span class="pf-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="pf-meta"><b>Vídeo automotivo</b><small>Automotivo</small></span>
+        </button>
+      </article>
+      <article class="pf-card reveal" data-cat="Social media">
+        <button class="pf-play" type="button" data-drive="1UYnFMed-mGifw9f54BtboIC2wQ5EhU8o" data-title="Conteúdo para redes sociais" aria-label="Assistir: Conteúdo para redes sociais" style="background-image:url('https://drive.google.com/thumbnail?id=1UYnFMed-mGifw9f54BtboIC2wQ5EhU8o&sz=w720')">
+          <span class="pf-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="pf-meta"><b>Conteúdo para redes sociais</b><small>Social media</small></span>
+        </button>
+      </article>
+      <article class="pf-card reveal" data-cat="Evento">
+        <button class="pf-play" type="button" data-drive="13L3jbcGco5xTzcB_oDDnIf8d13JurDpu" data-title="Cobertura de festa" aria-label="Assistir: Cobertura de festa" style="background-image:url('https://drive.google.com/thumbnail?id=13L3jbcGco5xTzcB_oDDnIf8d13JurDpu&sz=w720')">
+          <span class="pf-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="pf-meta"><b>Cobertura de festa</b><small>Evento</small></span>
+        </button>
+      </article>
+      <article class="pf-card reveal" data-cat="Conteúdo">
+        <button class="pf-play" type="button" data-drive="1H4hDdbkl8DSl-fa08hRxye_rSKTQA4Cy" data-title="Vídeo falado para redes sociais" aria-label="Assistir: Vídeo falado para redes sociais" style="background-image:url('https://drive.google.com/thumbnail?id=1H4hDdbkl8DSl-fa08hRxye_rSKTQA4Cy&sz=w720')">
+          <span class="pf-btn"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="pf-meta"><b>Vídeo falado para redes sociais</b><small>Conteúdo</small></span>
+        </button>
+      </article>
 
-  <!-- TRÁFEGO -->
-  <section class="alt" style="padding-top:84px">
-    <div class="wrap split reveal">
-      <div class="split-media">
-        <div class="visual" role="img" aria-label="Gráfico de crescimento em azul neon"><svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1226"/><stop offset=".55" stop-color="#101a3a"/><stop offset="1" stop-color="#050507"/></linearGradient><linearGradient id="b" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><rect width="640" height="420" fill="url(#g)"/><line x1="0" y1="0" x2="0" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="80" y1="0" x2="80" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="160" y1="0" x2="160" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="240" y1="0" x2="240" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="320" y1="0" x2="320" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="400" y1="0" x2="400" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="480" y1="0" x2="480" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="560" y1="0" x2="560" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="640" y1="0" x2="640" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="0" x2="640" y2="0" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="70" x2="640" y2="70" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="140" x2="640" y2="140" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="210" x2="640" y2="210" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="280" x2="640" y2="280" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="350" x2="640" y2="350" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="420" x2="640" y2="420" stroke="#ffffff" stroke-opacity=".05"/><rect x="70" y="260" width="44" height="70" rx="8" fill="url(#b)" fill-opacity="0.35"/><rect x="148" y="220" width="44" height="110" rx="8" fill="url(#b)" fill-opacity="0.48"/><rect x="226" y="240" width="44" height="90" rx="8" fill="url(#b)" fill-opacity="0.61"/><rect x="304" y="170" width="44" height="160" rx="8" fill="url(#b)" fill-opacity="0.74"/><rect x="382" y="120" width="44" height="210" rx="8" fill="url(#b)" fill-opacity="0.87"/><rect x="460" y="60" width="44" height="270" rx="8" fill="url(#b)" fill-opacity="1.0"/><polyline points="70,300 170,255 260,275 350,205 450,150 560,80" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/><circle cx="560" cy="80" r="9" fill="#38bdf8"/></svg></div>
-      </div>
+    </div>
+    <div class="cases reveal">
       <div>
-        <span class="kicker">Tráfego pago</span>
-        <h2>Anúncio sem estratégia é <em>dinheiro jogado fora</em></h2>
-        <p class="lead">Impulsionar qualquer post e torcer para vender não é estratégia. Na DRV, cada campanha nasce de um objetivo claro e de um criativo feito para aquele público.</p>
-        <ul class="checks">
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Público certo, na sua região</b> — campanhas segmentadas para quem realmente pode virar cliente.</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Criativo profissional</b> — vídeo e arte produzidos pela própria DRV, não material improvisado.</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Ajuste contínuo</b> — o que não performa sai, o que funciona ganha força. Sem verba parada.</span></li>
-        </ul>
+        <h3>Cases de campanha</h3>
+        <p>Estamos organizando os resultados das campanhas gerenciadas pela DRV — investimento, leads gerados, custo por lead e alcance — para publicar aqui somente com dados reais e autorização dos clientes. Nada de número inventado.</p>
       </div>
-    </div>
-  </section>
-
-  <!-- AUDIOVISUAL -->
-  <section>
-    <div class="wrap split rev reveal">
-      <div class="split-media">
-        <div class="visual" role="img" aria-label="Visual abstrato premium da DRV Digital"><svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1226"/><stop offset=".55" stop-color="#101a3a"/><stop offset="1" stop-color="#050507"/></linearGradient><linearGradient id="b" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#38bdf8"/></linearGradient></defs><rect width="640" height="420" fill="url(#g)"/><line x1="0" y1="0" x2="0" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="80" y1="0" x2="80" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="160" y1="0" x2="160" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="240" y1="0" x2="240" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="320" y1="0" x2="320" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="400" y1="0" x2="400" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="480" y1="0" x2="480" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="560" y1="0" x2="560" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="640" y1="0" x2="640" y2="420" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="0" x2="640" y2="0" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="70" x2="640" y2="70" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="140" x2="640" y2="140" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="210" x2="640" y2="210" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="280" x2="640" y2="280" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="350" x2="640" y2="350" stroke="#ffffff" stroke-opacity=".05"/><line x1="0" y1="420" x2="640" y2="420" stroke="#ffffff" stroke-opacity=".05"/><rect x="70" y="260" width="44" height="70" rx="8" fill="url(#b)" fill-opacity="0.35"/><rect x="148" y="220" width="44" height="110" rx="8" fill="url(#b)" fill-opacity="0.48"/><rect x="226" y="240" width="44" height="90" rx="8" fill="url(#b)" fill-opacity="0.61"/><rect x="304" y="170" width="44" height="160" rx="8" fill="url(#b)" fill-opacity="0.74"/><rect x="382" y="120" width="44" height="210" rx="8" fill="url(#b)" fill-opacity="0.87"/><rect x="460" y="60" width="44" height="270" rx="8" fill="url(#b)" fill-opacity="1.0"/><polyline points="70,300 170,255 260,275 350,205 450,150 560,80" fill="none" stroke="#e5e7eb" stroke-width="4" stroke-linecap="round"/><circle cx="560" cy="80" r="9" fill="#38bdf8"/></svg></div>
-      </div>
-      <div>
-        <span class="kicker">Produção audiovisual</span>
-        <h2>Conteúdo com cara de <em>empresa grande</em></h2>
-        <p class="lead">O cliente decide em segundos se confia na sua empresa — e o vídeo é o primeiro contato. A DRV cuida de todo o processo, do roteiro à entrega final.</p>
-        <ul class="checks">
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Roteiro antes da gravação</b> — cada vídeo tem objetivo: educar, gerar desejo ou vender.</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Captação profissional</b> — videomaker dedicado, com dias fixos de gravação.</span></li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><b>Edição profissional</b> — ritmo, legenda e formato certos para Reels, TikTok e anúncios.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- PORTFÓLIO -->
-  <section id="portfolio" class="alt">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">Portfólio</span>
-        <h2>Trabalhos que <em>falam por nós</em></h2>
-        <p>Uma seleção de vídeos produzidos pela DRV: depoimentos, cobertura de eventos e conteúdo para redes sociais. Toque em um vídeo para assistir.</p>
-      </div>
-      <div class="pf-grid reveal stagger">
-        <article class="pf-card">
-          <button class="pf-play" type="button" data-drive="11Ayu4RWKJY38Wqi7bLncS2NqKFrQM6uw" aria-label="Assistir: Depoimento em vídeo" style="background-image:linear-gradient(180deg,rgba(5,6,7,.05),rgba(5,6,7,.72)),url('https://lh3.googleusercontent.com/drive-storage/AJQWtBNseHwX_nj-aT5a3ClSNHaiNJfqPcYB29HP68BKs7vf03fiPssPS2jkGCDZqv12tI9ayuWwZvzarf6FHtkDm4KrzVOJW14RYge5_ffU=w720')">
-            <span class="pf-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="pf-meta"><b>Depoimento em vídeo</b><small>Depoimento</small></span>
-          </button>
-        </article>
-        <article class="pf-card">
-          <button class="pf-play" type="button" data-drive="1Yvnvuw-lgnUA5JOdgfDHQZNTSdlg3KdX" aria-label="Assistir: Cobertura de palestra" style="background-image:linear-gradient(180deg,rgba(5,6,7,.05),rgba(5,6,7,.72)),url('https://lh3.googleusercontent.com/drive-storage/AJQWtBN_TARwKR4bvM3OUzxhvBO-b_uUdreuOAaxDwDugvaiDBqWDssrPI3B-tZZb_9F-8RZ-SEZ2MSVbLTw-O7Mz40aXulCeTBJ57RSe6Xg=w720')">
-            <span class="pf-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="pf-meta"><b>Cobertura de palestra</b><small>Evento</small></span>
-          </button>
-        </article>
-        <article class="pf-card">
-          <button class="pf-play" type="button" data-drive="1Tl9opVbHNIA7j-_Q6rWVMlD666gShESb" aria-label="Assistir: Vídeo automotivo" style="background-image:linear-gradient(180deg,rgba(5,6,7,.05),rgba(5,6,7,.72)),url('https://lh3.googleusercontent.com/drive-storage/AJQWtBNTMiOMWANHDxGGgz2q3IgVdgHJEzS_rLYaQnuhVZPc9gKQlCr3whCrOAKRQKxvSipi5DP4FN-Gm5GllheBAAPv9jIHDYUXj-rMImgG=w720')">
-            <span class="pf-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="pf-meta"><b>Vídeo automotivo</b><small>Automotivo</small></span>
-          </button>
-        </article>
-        <article class="pf-card">
-          <button class="pf-play" type="button" data-drive="1UYnFMed-mGifw9f54BtboIC2wQ5EhU8o" aria-label="Assistir: Conteúdo para redes sociais" style="background-image:linear-gradient(180deg,rgba(5,6,7,.05),rgba(5,6,7,.72)),url('https://lh3.googleusercontent.com/drive-storage/AJQWtBNGYNb2KCq3S1hqACLOw3rcCgZxEvKMybqZNTLCoOqo2BEOiNhUiaF7007_gIvCm6IrM76HVrG8L6Qjplx26RDng-b7fxeR4-O1N6r9=w720')">
-            <span class="pf-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="pf-meta"><b>Conteúdo para redes sociais</b><small>Social media</small></span>
-          </button>
-        </article>
-        <article class="pf-card">
-          <button class="pf-play" type="button" data-drive="13L3jbcGco5xTzcB_oDDnIf8d13JurDpu" aria-label="Assistir: Cobertura de festa" style="background-image:linear-gradient(180deg,rgba(5,6,7,.05),rgba(5,6,7,.72)),url('https://lh3.googleusercontent.com/drive-storage/AJQWtBNXa0VfqFbLoemHTF2zlbwLt9OPgUjE4iZ5wWUQSylvU8Zwel7p0cZk0czoE2NJ-0JgzVhTbNRckO_WpcGSoDoLopegQNFD1ImEfrMd=w720')">
-            <span class="pf-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="pf-meta"><b>Cobertura de festa</b><small>Evento</small></span>
-          </button>
-        </article>
-        <article class="pf-card">
-          <button class="pf-play" type="button" data-drive="1H4hDdbkl8DSl-fa08hRxye_rSKTQA4Cy" aria-label="Assistir: Vídeo falado para redes sociais" style="background-image:linear-gradient(180deg,rgba(5,6,7,.05),rgba(5,6,7,.72)),url('https://lh3.googleusercontent.com/drive-storage/AJQWtBMWE-jDDtP4MRzSD0jXH7WnCVYyAHSpJ5B1Jv5VwIX_wmNjNqXgBcdb9ZnW6k4T3IBJsG_vF0mMu5VIz45rWWz9A7THCR15PXwRKYiO=w720')">
-            <span class="pf-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-            <span class="pf-meta"><b>Vídeo falado para redes sociais</b><small>Conteúdo</small></span>
-          </button>
-        </article>
-      </div>
-      <p style="margin-top:28px;color:var(--muted)" class="reveal">Quer um vídeo assim para a sua empresa? <a href="https://wa.me/5562984010813" target="_blank" rel="noopener" style="color:var(--blue-2);font-weight:800">Chama a DRV no WhatsApp</a>.</p>
-    </div>
-  </section>
-
-  <!-- INSIGHT -->
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="insight reveal">
-        <div class="big" data-count="7.8" data-suffix="%">7,8%</div>
-        <div>
-          <h3>Do faturamento das empresas é destinado ao marketing</h3>
-          <p>Esse foi o percentual médio apontado pela Gartner. Enquanto algumas empresas veem marketing como custo, as que crescem tratam como investimento — e colocam esse investimento para trabalhar com estratégia, conteúdo e tráfego.</p>
-          <small>Dado citado no conteúdo da DRV Digital, com base em levantamento da Gartner.</small>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- COMO FUNCIONA -->
-  <section id="como-funciona" class="alt">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">Como funciona</span>
-        <h2>Do primeiro papo ao <em>relatório do mês</em></h2>
-        <p>Um processo simples e organizado, para você acompanhar tudo sem precisar entender de marketing.</p>
-      </div>
-      <div class="process reveal stagger">
-        <div class="step"><span class="n">PASSO 01</span><h3>Diagnóstico</h3><p>Entendemos seu negócio, seu público, seus concorrentes e o que o seu Instagram precisa hoje.</p></div>
-        <div class="step"><span class="n">PASSO 02</span><h3>Estratégia</h3><p>Montamos o planejamento: calendário editorial, roteiros, campanhas e metas do mês.</p></div>
-        <div class="step"><span class="n">PASSO 03</span><h3>Produção &amp; campanhas</h3><p>Captação dos vídeos, edição, artes e anúncios no ar — tudo executado pela equipe DRV.</p></div>
-        <div class="step"><span class="n">PASSO 04</span><h3>Ajuste &amp; relatório</h3><p>Reuniões durante o mês e relatório mensal com resultados e próximos passos.</p></div>
-      </div>
-
-      <div style="margin-top:64px" class="reveal">
-        <span class="kicker">Gestão completa inclui</span>
-        <div class="included stagger reveal">
-          <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Planejamento por marca</b><span>Estratégia desenhada para o seu momento e o seu público.</span></div></div>
-          <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Calendário editorial</b><span>Conteúdo organizado para o mês inteiro, sem improviso.</span></div></div>
-          <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Roteiros, captação e edição</b><span>Vídeos produzidos de ponta a ponta pela DRV.</span></div></div>
-          <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Campanhas de tráfego pago</b><span>Gestão dos anúncios no Meta Ads, com verba de mídia à parte.</span></div></div>
-          <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Artes e criativos</b><span>Peças visuais alinhadas à identidade da sua marca.</span></div></div>
-          <div class="inc"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><div><b>Relatórios mensais</b><span>Números claros do que foi feito e do que gerou resultado.</span></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SEGMENTOS -->
-  <section id="segmentos">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">Para quem é</span>
-        <h2>Feito para negócios que vivem de <em>cliente local</em></h2>
-        <p>Se a sua empresa depende de agenda, mesa, balcão ou vitrine cheia, o digital certo coloca cliente na sua porta. Estes são os segmentos que a DRV mais atende:</p>
-      </div>
-      <div class="segments reveal stagger">
-        <span>Clínicas &amp; Estética</span>
-        <span>Salões &amp; Barbearias</span>
-        <span>Restaurantes &amp; Cafés</span>
-        <span>Lojas &amp; Moda</span>
-        <span>Odontologia</span>
-        <span>Academias</span>
-        <span>Espaços de Eventos</span>
-        <span>Educação &amp; Cursos</span>
-        <span>Pet Shops</span>
-        <span>Confeitarias &amp; Pizzarias</span>
-        <span>Marcas Pessoais</span>
-        <span>Negócios Locais</span>
-      </div>
-      <p style="margin-top:28px;color:var(--muted);max-width:640px" class="reveal">Atendimento <strong style="color:#fff">100% online</strong> para empresas de todo o Brasil.</p>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq" class="alt">
-    <div class="wrap">
-      <div class="sec-head reveal">
-        <span class="kicker">Dúvidas frequentes</span>
-        <h2>Perguntas de quem está <em>começando</em></h2>
-      </div>
-      <div class="faq reveal stagger">
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">A DRV atende empresas de qualquer lugar?<span class="icon">+</span></button>
-          <div class="faq-a">Sim. A gestão de tráfego, estratégia e conteúdo é feita de forma 100% online para empresas de qualquer lugar do Brasil.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">A verba dos anúncios está incluída?<span class="icon">+</span></button>
-          <div class="faq-a">Não. A verba de mídia (o valor investido nas plataformas de anúncio) é paga à parte pela sua empresa, direto nas contas de anúncio — que são sempre suas. A DRV faz a gestão estratégica e operacional das campanhas.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Preciso gravar vídeos ou a DRV cuida de tudo?<span class="icon">+</span></button>
-          <div class="faq-a">A DRV cuida de roteiro, captação e edição. Você (ou sua equipe) só precisa aparecer nos dias de gravação — a gente direciona tudo, do que falar à posição da câmera, para o processo ser rápido e leve.</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" aria-expanded="false">Como começo?<span class="icon">+</span></button>
-          <div class="faq-a">Chama a DRV no Instagram, em @drvdigital_. A gente conversa sobre o seu negócio, entende o momento da sua empresa e monta uma proposta sob medida — sem compromisso.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <div class="final">
-    <div class="wrap">
-      <a class="logo large" href="#top" aria-label="DRV Digital"><svg role="img" aria-label="DRV Digital"><use href="#drv-logo"/></svg></a>
-      <div class="rule"></div>
-      <h2>Sua empresa merece ser <em>encontrada</em></h2>
-      <p>Estratégia, conteúdo e crescimento digital — com produção audiovisual profissional e marketing focado em resultados.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-blue" href="https://wa.me/5562984010813" target="_blank" rel="noopener">Chamar a DRV no WhatsApp</a>
-        <a class="btn btn-ghost" href="#servicos">Rever os serviços</a>
-      </div>
+      <a class="btn btn-ghost" data-wa="portfolio" href="https://wa.me/5562984010813?text=Ol%C3%A1!%20Vi%20o%20portf%C3%B3lio%20da%20DRV%20e%20quero%20um%20v%C3%ADdeo%20assim%20para%20minha%20empresa." target="_blank" rel="noopener">Quero um vídeo assim</a>
     </div>
   </div>
+</section>
 
+<!-- MÉTODO -->
+<section class="method" id="metodo">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Método DRV</span>
+      <h2>Um processo estratégico. <em>Cada etapa com um propósito.</em></h2>
+    </div>
+    <div class="method-grid">
+      <article class="m-step reveal"><div class="big">01</div><h3>Diagnóstico</h3><p>Entendimento do negócio, público, mercado e objetivos.</p></article>
+      <article class="m-step reveal"><div class="big">02</div><h3>Planejamento</h3><p>Definição de estratégia, campanhas e direcionamento criativo.</p></article>
+      <article class="m-step reveal"><div class="big">03</div><h3>Execução</h3><p>Produção dos materiais, configuração e lançamento das campanhas.</p></article>
+      <article class="m-step reveal"><div class="big">04</div><h3>Otimização</h3><p>Monitoramento, análise de dados e ajustes estratégicos.</p></article>
+      <article class="m-step reveal"><div class="big">05</div><h3>Evolução</h3><p>Relatórios, aprendizados e novas oportunidades de crescimento.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- SEGMENTOS + DIFERENCIAIS -->
+<section class="segments">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Segmentos atendidos</span>
+      <h2>Estratégias para negócios <em>que querem crescer.</em></h2>
+    </div>
+    <div class="seg-grid">
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.2 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg>Clínicas e estética</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Odontologia</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Imobiliárias</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 3v8M9 3v8M7 11v10M17 3c-2 0-3 2.5-3 5s1 4 3 4v9"/></svg>Restaurantes e cafeterias</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7l1.5-3h13L20 7l-1 13H5L4 7z"/><path d="M9 10a3 3 0 0 0 6 0"/></svg>Lojas e comércio</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg>Academias e fitness</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.8L20 19M8.2 16.2L20 5"/></svg>Salões e barbearias</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4L2 9l10 5 10-5-10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>Educação e cursos</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Eventos</div>
+      <div class="seg reveal"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.8"/></svg>Negócios locais</div>
+    </div>
+
+    <div class="sec-head reveal" style="margin-top:clamp(64px,8vw,96px)">
+      <span class="kicker">Diferenciais</span>
+      <h2>Por que empresas escolhem <em>a DRV</em></h2>
+    </div>
+    <div class="diff-grid">
+      <article class="diff reveal"><div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></div><h3>Estratégia antes da execução</h3><p>Nenhum anúncio vai ao ar sem diagnóstico, público definido e objetivo claro.</p></article>
+      <article class="diff reveal"><div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15z"/></svg></div><h3>Criatividade com propósito comercial</h3><p>Vídeos e criativos bonitos, sim — mas feitos para gerar conversa e venda.</p></article>
+      <article class="diff reveal"><div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M21 20H3"/></svg></div><h3>Decisões orientadas por dados</h3><p>Testamos, medimos e mantemos o que performa. Sem achismo, sem desperdício.</p></article>
+      <article class="diff reveal"><div class="ico"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg></div><h3>Acompanhamento contínuo</h3><p>Monitoramento e otimização constantes, com relatórios que você entende.</p></article>
+    </div>
+  </div>
+</section>
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">Perguntas frequentes</span>
+      <h2>Dúvidas <em>respondidas</em></h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item reveal"><summary>O que a DRV faz?<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Somos uma agência de marketing e performance. Trabalhamos com gestão de tráfego pago (nosso principal serviço), produção audiovisual e estratégia digital — integrados para ajudar empresas a atrair clientes e fortalecer a marca.</p></details>
+      <details class="faq-item reveal"><summary>A DRV trabalha somente com tráfego pago?<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Não. O tráfego pago é nossa prioridade comercial, mas também produzimos vídeos e cuidamos da estratégia digital. Os serviços podem ser contratados juntos ou conforme a necessidade da sua empresa.</p></details>
+      <details class="faq-item reveal"><summary>A DRV também produz vídeos?<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Sim. Fazemos captação profissional, roteiros, edição, vídeos comerciais e institucionais, reels, criativos para anúncios e cobertura de eventos. Veja exemplos reais na seção de portfólio acima.</p></details>
+      <details class="faq-item reveal"><summary>A verba de anúncios está incluída?<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Não. A verba de mídia é paga separadamente pelo cliente, diretamente às plataformas de anúncios (Meta, por exemplo). Nosso trabalho é a estratégia, a configuração, o monitoramento e a otimização das campanhas — e ajudamos você a definir um orçamento adequado ao seu momento.</p></details>
+      <details class="faq-item reveal"><summary>Como funciona a gestão de tráfego?<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Começamos com um diagnóstico do negócio, planejamos a campanha, desenvolvemos os criativos, configuramos e publicamos os anúncios, e depois monitoramos e otimizamos continuamente, com relatórios de desempenho.</p></details>
+      <details class="faq-item reveal"><summary>A DRV atende empresas de outras cidades?<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Sim. O atendimento é online para todo o Brasil: estratégia, gestão de campanhas e acompanhamento acontecem remotamente, com reuniões e relatórios digitais.</p></details>
+      <details class="faq-item reveal"><summary>Como funciona a contratação?<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">Você chama no WhatsApp, entendemos o momento e os objetivos da sua empresa e montamos uma proposta sob medida — os serviços são contratados conforme a necessidade de cada negócio, sem pacote engessado.</p></details>
+      <details class="faq-item reveal"><summary>Como posso solicitar uma proposta?<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="ans">É só tocar em qualquer botão de WhatsApp desta página e contar o que a sua empresa procura: tráfego pago, vídeo ou estratégia completa. Respondemos com os próximos passos.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final">
+  <div class="wrap final-box">
+    <div class="logo-big reveal"><svg viewBox="-40 -40 2288 940" role="img" aria-label="DRV Digital"><use href="#drv-logo"/></svg></div>
+    <h2 class="reveal">Está pronto para levar sua empresa ao <em>próximo nível?</em></h2>
+    <p class="lead reveal">Vamos entender o momento do seu negócio e desenvolver uma estratégia para transformar seus objetivos em oportunidades reais.</p>
+    <a class="btn btn-primary reveal" data-wa="final" href="https://wa.me/5562984010813?text=Ol%C3%A1!%20Quero%20levar%20minha%20empresa%20ao%20pr%C3%B3ximo%20n%C3%ADvel.%20Pode%20me%20passar%20uma%20proposta%3F" target="_blank" rel="noopener">FALAR COM A DRV
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="foot">
+    <div class="foot-grid">
       <div>
-        <a class="logo" href="#top" aria-label="DRV Digital"><svg role="img" aria-label="DRV Digital"><use href="#drv-logo"/></svg></a>
-        <p style="margin-top:16px;color:var(--muted);font-size:14.5px;max-width:300px">Agência de marketing. Estratégia, conteúdo e crescimento digital para empresas de Goiás e de todo o Brasil.</p>
+        <a class="logo" href="#inicio" aria-label="DRV Digital — voltar ao início"><svg viewBox="-40 -40 2288 940" role="img" aria-label="DRV Digital"><use href="#drv-logo"/></svg></a>
+        <p>Agência de marketing e performance: tráfego pago, produção audiovisual e estratégia digital para empresas que querem crescer com inteligência.</p>
       </div>
-      <nav aria-label="Rodapé">
-        <a href="#servicos">Serviços</a>
-        <a href="#como-funciona">Como funciona</a>
-        <a href="#segmentos">Segmentos</a>
-        <a href="#faq">Dúvidas</a>
-        <a href="https://www.instagram.com/drvdigital_" target="_blank" rel="noopener">Instagram @drvdigital_</a>
-      </nav>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#trafego">Tráfego Pago</a></li>
+          <li><a href="#audiovisual">Audiovisual e portfólio</a></li>
+          <li><a href="#metodo">Método DRV</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Gestão de tráfego pago</a></li>
+          <li><a href="#audiovisual">Produção audiovisual</a></li>
+          <li><a href="#servicos">Estratégia digital</a></li>
+          <li><a href="#servicos">Acompanhamento e performance</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a data-wa="rodape" href="https://wa.me/5562984010813?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DRV%20Digital." target="_blank" rel="noopener">WhatsApp: (62) 98401-0813</a></li>
+          <li><a data-ig href="https://www.instagram.com/drvdigital_" target="_blank" rel="noopener">Instagram: @drvdigital_</a></li>
+          <li><a href="#inicio">Atendimento online — todo o Brasil</a></li>
+        </ul>
+      </div>
     </div>
     <div class="foot-bottom">
-      <span>© <span id="year"></span> DRV Digital — Atendimento online para todo o Brasil</span>
-      <span>Tráfego pago · Produção audiovisual · Estratégia</span>
+      <span>© <span id="year">2026</span> DRV Digital. Todos os direitos reservados.</span>
+      <span>Estratégia · Criatividade · Distribuição · Performance</span>
     </div>
   </div>
 </footer>
 
-<!-- Modal do portfólio: vídeo em tela cheia -->
-<div class="pf-modal" id="pfModal" hidden role="dialog" aria-modal="true" aria-label="Vídeo do portfólio">
-  <button class="pf-modal-close" id="pfModalClose" type="button" aria-label="Fechar vídeo">&times;</button>
-  <div class="pf-modal-box" id="pfModalBox"></div>
-</div>
+<a class="wa-float" id="waFloat" data-wa="flutuante" href="https://wa.me/5562984010813?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DRV%20Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar com a DRV no WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+</a>
 
+<div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Vídeo do portfólio">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="Fechar vídeo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <div id="modalFrame"></div>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script>
 (function(){
-  // Header on scroll
-  var header = document.getElementById('header');
-  function onScroll(){ header.classList.toggle('scrolled', window.scrollY > 10); }
-  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+"use strict";
+document.documentElement.classList.add('js');
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var fine=window.matchMedia('(pointer:fine)').matches;
+document.getElementById('year').textContent=new Date().getFullYear();
 
-  // Mobile menu
-  var btn = document.getElementById('menuBtn');
-  var menu = document.getElementById('mobileMenu');
-  btn.addEventListener('click', function(){
-    var open = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+/* header + whatsapp flutuante */
+var header=document.getElementById('header'),waFloat=document.getElementById('waFloat');
+function onScroll(){
+  header.classList.toggle('scrolled',window.scrollY>24);
+  waFloat.classList.toggle('show',window.scrollY>window.innerHeight*.72);
+}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* menu móvel */
+var burger=document.getElementById('burger'),mobileMenu=document.getElementById('mobileMenu');
+burger.addEventListener('click',function(){
+  var open=mobileMenu.classList.toggle('open');
+  burger.setAttribute('aria-expanded',open?'true':'false');
+});
+mobileMenu.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mobileMenu.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+
+/* UTMs -> mensagem do WhatsApp + eventos dataLayer */
+var params=new URLSearchParams(window.location.search);
+var utms=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].filter(function(k){return params.get(k);}).map(function(k){return k+'='+params.get(k);});
+document.querySelectorAll('[data-wa]').forEach(function(a){
+  if(utms.length){
+    try{
+      var u=new URL(a.href),t=u.searchParams.get('text')||'';
+      u.searchParams.set('text',t+' ('+utms.join(', ')+')');
+      a.href=u.toString();
+    }catch(e){}
+  }
+  a.addEventListener('click',function(){window.dataLayer.push({event:'clique_whatsapp',origem:a.getAttribute('data-wa')});});
+});
+document.querySelectorAll('[data-ig]').forEach(function(a){a.addEventListener('click',function(){window.dataLayer.push({event:'clique_instagram'});});});
+
+/* reveal por IntersectionObserver (fallback robusto) */
+var revealEls=document.querySelectorAll('.reveal');
+if(reduced||!('IntersectionObserver' in window)){
+  revealEls.forEach(function(el){el.classList.add('in');});
+}else{
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var siblings=en.target.parentElement?Array.prototype.filter.call(en.target.parentElement.children,function(c){return c.classList&&c.classList.contains('reveal');}):[];
+        var idx=Math.max(0,siblings.indexOf(en.target));
+        en.target.style.transitionDelay=Math.min(idx*90,450)+'ms';
+        en.target.classList.add('in');
+        io.unobserve(en.target);
+      }
+    });
+  },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  revealEls.forEach(function(el){io.observe(el);});
+}
+
+/* contadores ilustrativos do dashboard */
+function fmt(v,k){return k&&v>=1000?(v/1000).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mil':Math.round(v).toLocaleString('pt-BR');}
+var counters=document.querySelectorAll('[data-count]');
+function runCounter(el){
+  var target=parseFloat(el.getAttribute('data-count')),k=el.hasAttribute('data-fmt');
+  if(reduced){el.textContent=fmt(target,k);return;}
+  var t0=null;
+  function tick(t){
+    if(!t0)t0=t;
+    var p=Math.min((t-t0)/1600,1),e=1-Math.pow(1-p,3);
+    el.textContent=fmt(target*e,k);
+    if(p<1)requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+if('IntersectionObserver' in window){
+  var cio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){runCounter(en.target);cio.unobserve(en.target);}});},{threshold:.4});
+  counters.forEach(function(el){cio.observe(el);});
+}else{counters.forEach(runCounter);}
+
+/* gráfico: desenho da linha */
+var line=document.getElementById('chartLine');
+if(line&&!reduced){
+  var len=line.getTotalLength();
+  line.style.strokeDasharray=len;line.style.strokeDashoffset=len;
+  line.style.transition='stroke-dashoffset 2.2s cubic-bezier(.22,1,.36,1) .3s';
+  requestAnimationFrame(function(){requestAnimationFrame(function(){line.style.strokeDashoffset='0';});});
+}
+
+/* tilt 3D (desktop) + brilho seguindo o cursor */
+if(fine&&!reduced){
+  document.querySelectorAll('[data-tilt],#dashCard').forEach(function(card){
+    card.addEventListener('mousemove',function(ev){
+      var r=card.getBoundingClientRect();
+      var x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;
+      card.style.setProperty('--mx',(x*100)+'%');
+      card.style.setProperty('--my',(y*100)+'%');
+      card.style.transform='rotateY('+((x-.5)*7)+'deg) rotateX('+((.5-y)*7)+'deg) translateY(-3px)';
+    });
+    card.addEventListener('mouseleave',function(){card.style.transform='';});
   });
-  menu.querySelectorAll('a').forEach(function(a){
-    a.addEventListener('click', function(){ menu.classList.remove('open'); btn.setAttribute('aria-expanded','false'); });
+  /* botões magnéticos sutis */
+  document.querySelectorAll('.btn-primary').forEach(function(btn){
+    btn.addEventListener('mousemove',function(ev){
+      var r=btn.getBoundingClientRect();
+      btn.style.transform='translate('+((ev.clientX-r.left-r.width/2)*.12)+'px,'+((ev.clientY-r.top-r.height/2)*.22-2)+'px)';
+    });
+    btn.addEventListener('mouseleave',function(){btn.style.transform='';});
   });
+}
 
-  // Duplicate marquee content for seamless loop
-  var track = document.getElementById('marqueeTrack');
-  track.innerHTML += track.innerHTML;
-
-  // FAQ accordion
-  document.querySelectorAll('.faq-item').forEach(function(item){
-    var q = item.querySelector('.faq-q');
-    q.addEventListener('click', function(){
-      var isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(function(o){
-        o.classList.remove('open'); o.querySelector('.faq-q').setAttribute('aria-expanded','false');
-      });
-      if(!isOpen){ item.classList.add('open'); q.setAttribute('aria-expanded','true'); }
+/* filtro de categorias do portfólio */
+var cats=document.querySelectorAll('.cat'),cards=document.querySelectorAll('.pf-card');
+cats.forEach(function(btn){
+  btn.addEventListener('click',function(){
+    cats.forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    var f=btn.getAttribute('data-filter');
+    cards.forEach(function(card){
+      card.classList.toggle('hide',f!=='todos'&&card.getAttribute('data-cat')!==f);
     });
   });
+});
 
-  // Reveal on scroll
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if('IntersectionObserver' in window && !reduced){
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, {threshold:.08});
-    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
-  } else {
-    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
-  }
+/* modal de vídeo (tela cheia 9:16) */
+var modal=document.getElementById('videoModal'),frame=document.getElementById('modalFrame'),closeBtn=document.getElementById('modalClose'),lastFocus=null;
+function openVideo(id,title){
+  lastFocus=document.activeElement;
+  frame.innerHTML='<iframe src="https://drive.google.com/file/d/'+id+'/preview?autoplay=1" title="'+title+'" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>';
+  modal.classList.add('open');
+  document.body.style.overflow='hidden';
+  closeBtn.focus();
+  window.dataLayer.push({event:'abrir_video',video:title});
+}
+function closeVideo(){
+  modal.classList.remove('open');
+  frame.innerHTML='';
+  document.body.style.overflow='';
+  if(lastFocus)lastFocus.focus();
+}
+document.querySelectorAll('.pf-play').forEach(function(btn){
+  btn.addEventListener('click',function(){openVideo(btn.getAttribute('data-drive'),btn.getAttribute('data-title')||'Vídeo do portfólio');});
+});
+closeBtn.addEventListener('click',closeVideo);
+modal.addEventListener('click',function(ev){if(ev.target===modal)closeVideo();});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&modal.classList.contains('open'))closeVideo();});
 
-
-  // Portfólio: abre o vídeo em modal tela cheia (player do Drive não cabe no card)
-  var pfModal = document.getElementById('pfModal');
-  var pfBox = document.getElementById('pfModalBox');
-  var pfClose = document.getElementById('pfModalClose');
-  var pfLastFocus = null;
-  function pfOpen(el){
-    pfLastFocus = el;
-    pfBox.innerHTML = '';
-    var f = document.createElement('iframe');
-    f.src = 'https://drive.google.com/file/d/' + el.getAttribute('data-drive') + '/preview?autoplay=1';
-    f.setAttribute('allow','autoplay; fullscreen');
-    f.setAttribute('allowfullscreen','');
-    f.title = el.getAttribute('aria-label') || 'Vídeo do portfólio';
-    pfBox.appendChild(f);
-    pfModal.hidden = false;
-    document.body.classList.add('pf-lock');
-    requestAnimationFrame(function(){ pfModal.classList.add('open'); pfClose.focus(); });
-  }
-  function pfCloseModal(){
-    if(pfModal.hidden) return;
-    pfModal.classList.remove('open');
-    pfModal.hidden = true;
-    pfBox.innerHTML = ''; // remove o iframe: para o vídeo na hora
-    document.body.classList.remove('pf-lock');
-    if(pfLastFocus) pfLastFocus.focus();
-  }
-  document.querySelectorAll('.pf-play').forEach(function(el){
-    el.addEventListener('click', function(){ pfOpen(el); });
+/* GSAP: parallax e funil (progressivo; sem GSAP o site segue funcional) */
+window.addEventListener('load',function(){
+  if(reduced||typeof gsap==='undefined')return;
+  if(typeof ScrollTrigger!=='undefined')gsap.registerPlugin(ScrollTrigger);
+  gsap.fromTo('.f-layer',{opacity:0,y:36,rotateX:-24},{opacity:1,y:0,rotateX:0,duration:1,stagger:.14,ease:'power3.out',
+    scrollTrigger:typeof ScrollTrigger!=='undefined'?{trigger:'#funnel',start:'top 78%'}:undefined});
+  gsap.to('#funnel',{rotateY:5,duration:5,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  gsap.utils.toArray('.float-chip').forEach(function(chip,i){
+    gsap.to(chip,{y:i?-12:12,duration:3.2+i,yoyo:true,repeat:-1,ease:'sine.inOut'});
   });
-  pfClose.addEventListener('click', pfCloseModal);
-  pfModal.addEventListener('click', function(ev){ if(ev.target === pfModal) pfCloseModal(); });
-  document.addEventListener('keydown', function(ev){ if(ev.key === 'Escape') pfCloseModal(); });
-
-
-  // Animações premium
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  requestAnimationFrame(function(){ document.body.classList.add('loaded'); });
-
-  // Contador animado (só número real já presente no conteúdo: 7,8% Gartner)
-  var counter = document.querySelector('[data-count]');
-  if(counter && 'IntersectionObserver' in window && !reduceMotion){
-    var target = parseFloat(counter.getAttribute('data-count'));
-    var suffix = counter.getAttribute('data-suffix') || '';
-    var cio = new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        if(!e.isIntersecting) return;
-        cio.unobserve(counter);
-        var t0 = null, dur = 1600;
-        function tick(ts){
-          if(!t0) t0 = ts;
-          var k = Math.min((ts - t0) / dur, 1);
-          var ease = 1 - Math.pow(1 - k, 4);
-          counter.textContent = (target * ease).toFixed(1).replace('.', ',') + suffix;
-          if(k < 1) requestAnimationFrame(tick);
-        }
-        requestAnimationFrame(tick);
-      });
-    }, {threshold:.4});
-    cio.observe(counter);
-  }
-
-  // Brilho dos botões seguindo o cursor
-  if(window.matchMedia('(hover: hover)').matches && !reduceMotion){
-    document.querySelectorAll('.btn').forEach(function(b){
-      b.addEventListener('pointermove', function(ev){
-        var r = b.getBoundingClientRect();
-        b.style.setProperty('--mx', ((ev.clientX - r.left) / r.width * 100) + '%');
-        b.style.setProperty('--my', ((ev.clientY - r.top) / r.height * 100) + '%');
-      });
+  if(typeof ScrollTrigger!=='undefined'){
+    gsap.utils.toArray('.sec-head h2').forEach(function(h){
+      gsap.fromTo(h,{backgroundPosition:'0% 0%'},{scrollTrigger:{trigger:h,start:'top 85%'},duration:1.2,ease:'power2.out'});
     });
   }
-
-  // CTA final + botão flutuante entram em cena
-  var finalCta = document.querySelector('.final');
-  var waFloat = document.querySelector('.wa-float');
-  if('IntersectionObserver' in window && !reduceMotion){
-    if(finalCta){
-      var fio = new IntersectionObserver(function(es){
-        es.forEach(function(e){ if(e.isIntersecting){ finalCta.classList.add('in-view'); fio.unobserve(finalCta); } });
-      }, {threshold:.25});
-      fio.observe(finalCta);
-    }
-    if(waFloat){
-      var wio = new IntersectionObserver(function(es){
-        es.forEach(function(e){ waFloat.classList.toggle('show', !e.isIntersecting); });
-      }, {threshold:0});
-      var heroEl = document.querySelector('.hero');
-      if(heroEl) wio.observe(heroEl); else waFloat.classList.add('show');
-    }
-  } else {
-    if(finalCta) finalCta.classList.add('in-view');
-    if(waFloat) waFloat.classList.add('show');
-  }
-
-  // Parallax leve do hero (grade de linhas + card) ao rolar
-  var heroGrid = document.querySelector('.hero-grid-lines');
-  var heroCard = document.querySelector('.hero-card');
-  if(heroGrid && !reduceMotion){
-    var hTick = false;
-    window.addEventListener('scroll', function(){
-      if(hTick) return; hTick = true;
-      requestAnimationFrame(function(){
-        var y = window.scrollY;
-        if(y < window.innerHeight){
-          heroGrid.style.transform = 'translateY(' + (y * .18).toFixed(1) + 'px)';
-          if(heroCard && document.body.classList.contains('loaded')){
-            heroCard.style.translate = '0 ' + (y * -.05).toFixed(1) + 'px';
-          }
-        }
-        hTick = false;
-      });
-    }, {passive:true});
-  }
-
-  document.getElementById('year').textContent = new Date().getFullYear();
+});
 })();
-
-  var visuals=document.querySelectorAll('.visual');
-  if(visuals.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    var ticking=false;
-    window.addEventListener('scroll',function(){
-      if(ticking) return; ticking=true;
-      requestAnimationFrame(function(){
-        visuals.forEach(function(v){
-          var r=v.getBoundingClientRect();
-          var off=(r.top+r.height/2-window.innerHeight/2)*-.04;
-          v.style.transform='translateY('+off.toFixed(1)+'px)';
-        });
-        ticking=false;
-      });
+</script>
+<script>
+/* HERO 3D — Three.js (carregamento preguiçoso, fallback silencioso) */
+(function(){
+"use strict";
+var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduced)return;
+var canvas=document.getElementById('hero3d');
+if(!canvas)return;
+function init(){
+  if(typeof THREE==='undefined')return;
+  var renderer;
+  try{renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:true});}
+  catch(e){return;} /* sem WebGL: fica o gradiente CSS */
+  var mobile=window.innerWidth<720;
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,mobile?1.4:1.8));
+  var scene=new THREE.Scene();
+  var camera=new THREE.PerspectiveCamera(55,1,.1,100);
+  camera.position.set(0,0,14);
+  /* partículas luminosas */
+  var count=mobile?260:650;
+  var pos=new Float32Array(count*3);
+  for(var i=0;i<count;i++){
+    pos[i*3]=(Math.random()-.5)*30;
+    pos[i*3+1]=(Math.random()-.5)*17;
+    pos[i*3+2]=(Math.random()-.5)*10-2;
+  }
+  var geo=new THREE.BufferGeometry();
+  geo.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  var pts=new THREE.Points(geo,new THREE.PointsMaterial({color:0x6db4ff,size:.055,transparent:true,opacity:.75,depthWrite:false}));
+  scene.add(pts);
+  /* sólidos geométricos translúcidos (wireframe + vidro) */
+  var group=new THREE.Group();scene.add(group);
+  function shape(geometry,x,y,z,color,op){
+    var solid=new THREE.Mesh(geometry,new THREE.MeshPhysicalMaterial({color:color,transparent:true,opacity:op,roughness:.15,metalness:.1}));
+    var wire=new THREE.LineSegments(new THREE.EdgesGeometry(geometry),new THREE.LineBasicMaterial({color:0x7fc0ff,transparent:true,opacity:.55}));
+    var holder=new THREE.Group();holder.add(solid);holder.add(wire);
+    holder.position.set(x,y,z);group.add(holder);return holder;
+  }
+  var shapes=[
+    shape(new THREE.IcosahedronGeometry(1.5,0),6.4,2.6,-2,0x2f7bff,.16),
+    shape(new THREE.OctahedronGeometry(1.05,0),-7.2,-2.4,-3,0x38d6ff,.13),
+    shape(new THREE.TorusGeometry(1.15,.34,14,42),7.6,-3.1,-4,0x2f7bff,.12),
+    shape(new THREE.IcosahedronGeometry(.7,0),-6.2,3.4,-4,0x57a8ff,.14)
+  ];
+  scene.add(new THREE.AmbientLight(0x8fb8ff,.9));
+  var key=new THREE.PointLight(0x2f7bff,60,60);key.position.set(8,6,8);scene.add(key);
+  var rim=new THREE.PointLight(0x38d6ff,34,60);rim.position.set(-9,-4,6);scene.add(rim);
+  var mx=0,my=0,tx=0,ty=0;
+  if(window.matchMedia('(pointer:fine)').matches){
+    window.addEventListener('mousemove',function(ev){
+      tx=(ev.clientX/window.innerWidth-.5)*2;
+      ty=(ev.clientY/window.innerHeight-.5)*2;
     },{passive:true});
   }
+  function resize(){
+    var w=canvas.clientWidth||window.innerWidth,h=canvas.clientHeight||window.innerHeight;
+    renderer.setSize(w,h,false);
+    camera.aspect=w/h;camera.updateProjectionMatrix();
+  }
+  window.addEventListener('resize',resize);resize();
+  var running=true;
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){running=es[0].isIntersecting;},{threshold:0}).observe(canvas);
+  }
+  var clock=new THREE.Clock();
+  (function loop(){
+    requestAnimationFrame(loop);
+    if(!running)return;
+    var t=clock.getElapsedTime();
+    mx+=(tx-mx)*.045;my+=(ty-my)*.045;
+    group.rotation.y=mx*.22;group.rotation.x=my*.14;
+    pts.rotation.y=t*.016;pts.rotation.x=Math.sin(t*.07)*.05;
+    shapes.forEach(function(s,i){
+      s.rotation.x=t*(.16+i*.045);s.rotation.y=t*(.2+i*.05);
+      s.position.y+=Math.sin(t*.9+i*1.7)*.0022;
+    });
+    camera.position.x=mx*1.1;camera.position.y=-my*.7;
+    camera.lookAt(0,0,0);
+    renderer.render(scene,camera);
+  })();
+}
+var loaded=false;
+function loadThree(){
+  if(loaded)return;loaded=true;
+  var s=document.createElement('script');
+  s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+  s.defer=true;s.onload=init;s.onerror=function(){/* fallback: gradiente CSS */};
+  document.head.appendChild(s);
+}
+if('requestIdleCallback' in window)requestIdleCallback(loadThree,{timeout:1800});
+else window.addEventListener('load',function(){setTimeout(loadThree,350);});
+})();
 </script>
-<a class="wa-float" href="https://wa.me/5562984010813" target="_blank" rel="noopener" aria-label="Falar com a DRV no WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg></a>
+<!--
+  ATIVAÇÃO DE RASTREAMENTO — cole os IDs reais e remova os comentários:
+  GTM: <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+  GA4: <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  Meta Pixel: fbq('init','000000000000000'); fbq('track','PageView');
+-->
 </body>
 </html>
