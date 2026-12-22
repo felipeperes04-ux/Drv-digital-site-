@@ -47,9 +47,11 @@ p{margin:0}
 @media(min-width:768px){.wrap{width:min(var(--max),100% - 64px)}}
 
 /* ---------- Logo (vetorial aprovada) ---------- */
-.logo{display:inline-flex;flex-shrink:0}
-.logo svg{height:40px;width:auto;display:block}
-.logo.large svg{height:clamp(84px,16vw,160px)}
+/* Largura explícita na proporção do viewBox (2288×940 ≈ 2,434): sem isso o
+   <svg> sem viewBox próprio assume a largura padrão de 300px e estoura o header no mobile */
+.logo{display:inline-flex;flex-shrink:0;min-width:0}
+.logo svg{height:40px;width:97px;max-width:100%;display:block}
+.logo.large svg{height:clamp(84px,16vw,160px);width:min(389px,38.9vw)}
 
 /* ---------- Header ---------- */
 header{
@@ -57,7 +59,8 @@ header{
   border-bottom:1px solid transparent;transition:.25s;
 }
 header.scrolled{background:rgba(5,6,7,.88);backdrop-filter:blur(14px);border-bottom-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;height:72px;max-width:100%}
+.nav-actions{display:flex;gap:10px;align-items:center;flex-shrink:0;margin-left:auto}
 .nav-links{display:none;align-items:center;gap:6px}
 .nav-links a{padding:10px 14px;font-size:14.5px;font-weight:600;color:var(--muted);border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
 .nav-links a:hover{color:#fff;background:rgba(255,255,255,.06)}
@@ -80,6 +83,20 @@ header.scrolled{background:rgba(5,6,7,.88);backdrop-filter:blur(14px);border-bot
 .mobile-menu a{display:flex;align-items:center;min-height:48px;padding:10px 6px;font-weight:700;border-bottom:1px solid var(--line);color:var(--text)}
 .mobile-menu a:last-of-type{border-bottom:0}
 @media(min-width:900px){.nav-links{display:flex}.menu-btn{display:none}.mobile-menu{display:none!important}}
+/* Header mobile: logo à esquerda + botão inteiro, sem corte nem overflow */
+@media(max-width:899px){
+  .nav{gap:10px}
+  .logo svg{height:36px;width:88px}
+  .nav-actions{gap:8px}
+  .nav-actions .btn-sm{padding:10px 14px;font-size:13.5px}
+  .menu-btn{width:42px;height:42px;flex-shrink:0}
+}
+@media(max-width:380px){
+  .wrap{width:calc(100% - 32px)}
+  .logo svg{height:32px;width:78px}
+  .nav-actions .btn-sm{padding:9px 12px;font-size:13px}
+  .menu-btn{width:40px;height:40px}
+}
 
 /* ---------- Hero ---------- */
 .hero{position:relative;padding:138px 0 0;overflow:hidden}
@@ -307,12 +324,11 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:44px 0 34
     <nav class="nav-links" aria-label="Navegação principal">
       <a href="#servicos">Serviços</a>
       <a href="#portfolio">Portfólio</a>
-      <a href="#portfolio">Portfólio</a>
-    <a href="#como-funciona">Como funciona</a>
+      <a href="#como-funciona">Como funciona</a>
       <a href="#segmentos">Segmentos</a>
       <a href="#faq">Dúvidas</a>
     </nav>
-    <div style="display:flex;gap:10px;align-items:center">
+    <div class="nav-actions">
       <a class="btn btn-blue btn-sm" href="https://wa.me/5562984010813" target="_blank" rel="noopener">Falar no WhatsApp</a>
       <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
